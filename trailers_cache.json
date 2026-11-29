@@ -4,6 +4,42 @@
       "category": "Recomendaciones para vos",
       "items": [
         {
+          "title": "Adam-12",
+          "subtitle": "SERIE • 1968 • 7 Temporadas",
+          "media_type": "SERIE",
+          "year": "1968",
+          "extra_info": "7 Temporadas",
+          "poster_url": "https://image.tmdb.org/t/p/w500/jXlPZz943xMbqfp2Ne1OvOWaPo.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/dM6fTSA55edFYGPTc7VOaaz9NdK.jpg",
+          "overview": "Serie de TV (1968-1975). Dos agentes de la policía patrullan la ciudad de Los Angeles: el veterano oficial Pete Malloy y su compañero novato Jim Reed.",
+          "youtube_id": "1szAjPLia4U",
+          "trailer_url": "https://www.youtube.com/watch?v=1szAjPLia4U"
+        },
+        {
+          "title": "El camino del pequeño guerrero",
+          "subtitle": "PELÍCULA • 2026 • 1h 47m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/90ZboGgICWBdAojHVXyVuMypeko.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+          "overview": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
+          "youtube_id": "JfWIorton2s",
+          "trailer_url": "https://www.youtube.com/watch?v=JfWIorton2s"
+        },
+        {
+          "title": "Las disculpas de Vicentina",
+          "subtitle": "PELÍCULA • 2026 • 2h 26m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "2h 26m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cu2zfOeIUz6dpx9x6djXe34714t.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
+          "overview": "A sus 75 años, Vicentina se enfrenta a la muerte de su hijo, un conductor de autobús que provocó una tragedia al precipitarse desde un viaducto. Dado que la investigación apunta a un posible suicidio, se pone en contacto con las familias de las víctimas para ofrecerles sus disculpas y buscar su perdón.",
+          "youtube_id": "Rrs9R7REqs4",
+          "trailer_url": "https://www.youtube.com/watch?v=Rrs9R7REqs4"
+        },
+        {
           "title": "Coppola, el representante",
           "subtitle": "SERIE • 2024 • 2 Temporadas",
           "media_type": "SERIE",
@@ -72,8 +108,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/7jgWeKWsfKNsP435209TWnv84Ta.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
           "overview": "Desde las barricadas de París hasta las arenas del desierto africano, el pueblo responde al llamado de De Gaulle para liberar su país. Pero, mientras los Aliados deciden el futuro de Francia sin él, la resistencia desafía lo que la Historia parecía haber escrito ya.",
-          "youtube_id": "TXRfaZ6QZ78",
-          "trailer_url": "https://www.youtube.com/watch?v=TXRfaZ6QZ78"
+          "youtube_id": "wONDTU-3HDM",
+          "trailer_url": "https://www.youtube.com/watch?v=wONDTU-3HDM"
         },
         {
           "title": "Tigre De Papel",
@@ -84,8 +120,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
           "overview": "Dos hermanos persiguen el sueño americano, pero se ven envueltos en una peligrosa trama de la mafia rusa que aterroriza a su familia, poniendo a prueba su vínculo a medida que la traición se hace posible.",
-          "youtube_id": "94lUGnieKu8",
-          "trailer_url": "https://www.youtube.com/watch?v=94lUGnieKu8"
+          "youtube_id": "1TLU8jhKsHg",
+          "trailer_url": "https://www.youtube.com/watch?v=1TLU8jhKsHg"
         },
         {
           "title": "Las Esposas Cazadoras",
@@ -96,8 +132,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
           "overview": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
-          "youtube_id": "UbuwWdp-MG0",
-          "trailer_url": "https://www.youtube.com/watch?v=UbuwWdp-MG0"
+          "youtube_id": "oI7vL0vXZIw",
+          "trailer_url": "https://www.youtube.com/watch?v=oI7vL0vXZIw"
         },
         {
           "title": "The Mosquito Bowl: Un partido en plena guerra",
@@ -120,8 +156,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
           "overview": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
-          "youtube_id": "OGVBFnWLdmw",
-          "trailer_url": "https://www.youtube.com/watch?v=OGVBFnWLdmw"
+          "youtube_id": "2JM5Z7VCBBY",
+          "trailer_url": "https://www.youtube.com/watch?v=2JM5Z7VCBBY"
         },
         {
           "title": "Scrubs",
@@ -266,42 +302,6 @@
           "overview": "La serie documental explora algunas teorías alrededor de la muerte de \"El Gallo de Oro\" que quedaron marcadas por la violencia, el misterio y la ausencia de una verdad definitiva, así como el legado de un artista que sigue vigente en la memoria colectiva mexicana.",
           "youtube_id": "HNmmvryP2DY",
           "trailer_url": "https://www.youtube.com/watch?v=HNmmvryP2DY"
-        },
-        {
-          "title": "Gordon",
-          "subtitle": "SERIE • 2026 • 1 Temporada",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "1 Temporada",
-          "poster_url": "https://image.tmdb.org/t/p/w500/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg",
-          "overview": "Inspirada en hechos reales, sigue la transformación de Aníbal Gordon (Rodrigo de la Serna), un delincuente común que, sin dejar de delinquir, se convirtió en un implacable agente paraestatal en el marco de la violencia política de la década de los setenta en Argentina.",
-          "youtube_id": "BWs_qLVSNMo",
-          "trailer_url": "https://www.youtube.com/watch?v=BWs_qLVSNMo"
-        },
-        {
-          "title": "Cómo proteger a una estrella",
-          "subtitle": "PELÍCULA • 2026 • 1h 49m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 49m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-          "overview": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
-          "youtube_id": "iz9IdB0628s",
-          "trailer_url": "https://www.youtube.com/watch?v=iz9IdB0628s"
-        },
-        {
-          "title": "Coraje, el perro cobarde",
-          "subtitle": "SERIE • 1999 • 4 Temporadas",
-          "media_type": "SERIE",
-          "year": "1999",
-          "extra_info": "4 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/6GgsPD43JYdQT1IdwByItdIrr5f.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
-          "overview": "Las extravagantes aventuras de Coraje, un perro cobarde que debe superar sus propios miedos para defender heroicamente a sus desprevenidos dueños, unos granjeros, de todo tipo de peligros, sucesos paranormales y amenazas que acechan sus tierras.",
-          "youtube_id": "5pBHLRTHBT8",
-          "trailer_url": "https://www.youtube.com/watch?v=5pBHLRTHBT8"
         }
       ]
     },
@@ -317,32 +317,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
           "overview": "La historia se desarrolla en un futuro lejano, en el año 2898 AD. El mundo está en caos y decadencia, y una sociedad llamada 'The Complex', formada por la élite y los ricos, tiene acceso a todos los recursos restantes del planeta. Aquellos que no pudieron comprar su entrada en el complejo viven en extensos barrios marginales, donde la comida y el agua son muy escasas.  En este mundo, llega un rayo de esperanza, donde la gente cree que Dios vendrá a rescatarlos en forma de un avatar. Ashwathama, un guerrero inmortal de la era del Mahabharata, busca redención protegiendo al niño que reside en el vientre de Sumathi.  Al mismo tiempo, The Complex intenta capturar a Sumathi, colocando una recompensa por su cabeza. Aquí es donde entra Bhairava, un cazarrecompensas. Él intenta luchar contra Ashwathama y reclamar la recompensa para sí mismo.",
-          "youtube_id": "Bsu3V6mayHs",
-          "trailer_url": "https://www.youtube.com/watch?v=Bsu3V6mayHs"
-        },
-        {
-          "title": "Cómo proteger a una estrella",
-          "subtitle": "PELÍCULA • 2026 • 1h 49m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 49m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-          "overview": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
-          "youtube_id": "2oUAOVY5ycY",
-          "trailer_url": "https://www.youtube.com/watch?v=2oUAOVY5ycY"
-        },
-        {
-          "title": "No nos rendimos",
-          "subtitle": "PELÍCULA • 2026 • 2h 20m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "2h 20m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/6cHYHIv2tcUAZsyzUi5Hcwa1IAB.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
-          "overview": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
-          "youtube_id": "mhf5E-jyiH0",
-          "trailer_url": "https://www.youtube.com/watch?v=mhf5E-jyiH0"
+          "youtube_id": "aninoDcPWo4",
+          "trailer_url": "https://www.youtube.com/watch?v=aninoDcPWo4"
         },
         {
           "title": "Hermanastras",
@@ -357,6 +333,30 @@
           "trailer_url": "https://www.youtube.com/watch?v=PrUmaqhAN-A"
         },
         {
+          "title": "Cómo proteger a una estrella",
+          "subtitle": "PELÍCULA • 2026 • 1h 49m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 49m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+          "overview": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
+          "youtube_id": "iz9IdB0628s",
+          "trailer_url": "https://www.youtube.com/watch?v=iz9IdB0628s"
+        },
+        {
+          "title": "No nos rendimos",
+          "subtitle": "PELÍCULA • 2026 • 2h 20m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "2h 20m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/6cHYHIv2tcUAZsyzUi5Hcwa1IAB.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+          "overview": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
+          "youtube_id": "mhf5E-jyiH0",
+          "trailer_url": "https://www.youtube.com/watch?v=mhf5E-jyiH0"
+        },
+        {
           "title": "The Mosquito Bowl: Un partido en plena guerra",
           "subtitle": "PELÍCULA • 2026 • 2h 9m",
           "media_type": "PELÍCULA",
@@ -367,6 +367,18 @@
           "overview": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
           "youtube_id": "-NrSorYhpl4",
           "trailer_url": "https://www.youtube.com/watch?v=-NrSorYhpl4"
+        },
+        {
+          "title": "Quasimodo, l'âme de Paris",
+          "subtitle": "PELÍCULA • 2026 • 1h 46m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 46m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+          "overview": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
+          "youtube_id": "f1gCbWj1LIM",
+          "trailer_url": "https://www.youtube.com/watch?v=f1gCbWj1LIM"
         },
         {
           "title": "Sueño de fuga",
@@ -405,28 +417,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=5Fgq4Osh6XQ"
         },
         {
-          "title": "El señor de los anillos: La comunidad del anillo",
-          "subtitle": "PELÍCULA • 2001 • 2h 59m",
+          "title": "Parásitos",
+          "subtitle": "PELÍCULA • 2019 • 2h 12m",
           "media_type": "PELÍCULA",
-          "year": "2001",
-          "extra_info": "2h 59m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-          "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
-          "youtube_id": "3GJp6p_mgPo",
-          "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
-        },
-        {
-          "title": "Heartland",
-          "subtitle": "SERIE • 2007 • 20 Temporadas",
-          "media_type": "SERIE",
-          "year": "2007",
-          "extra_info": "20 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/osAYIqIGtnVpqz4FDdGjCezE11z.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg",
-          "overview": "La rebelde Amy se recupera de la súbita muerte de su madre cuando a ella y a su abuelo los amenazan con quitarles el rancho.",
-          "youtube_id": "8vebvZ9Q7_o",
-          "trailer_url": "https://www.youtube.com/watch?v=8vebvZ9Q7_o"
+          "year": "2019",
+          "extra_info": "2h 12m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/j4AOjNlhvudYDijiT0lxeHAsPkk.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+          "overview": "Tanto Gi Taek como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo, empieza a recibir clases particulares en casa de Park, las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados impresivibles.",
+          "youtube_id": "broPd_xWuTw",
+          "trailer_url": "https://www.youtube.com/watch?v=broPd_xWuTw"
         }
       ]
     },
@@ -494,18 +494,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=4WMuAEQ-LIA"
         },
         {
-          "title": "Avatar: Fuego y ceniza",
-          "subtitle": "PELÍCULA • 2025 • 3h 18m",
-          "media_type": "PELÍCULA",
-          "year": "2025",
-          "extra_info": "3h 18m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-          "overview": "Devastados por la guerra contra la RDA y la perdida de su hijo mayor, Jake Sully y Neytiri se enfrentan a una nueva amenaza en Pandora: el pueblo de la ceniza, una violenta tribu Na'vi ávida de poder liderada por los despiadados Varang.",
-          "youtube_id": "z05pKcZwz-U",
-          "trailer_url": "https://www.youtube.com/watch?v=z05pKcZwz-U"
-        },
-        {
           "title": "Los vengadores",
           "subtitle": "SERIE • 1961 • 6 Temporadas",
           "media_type": "SERIE",
@@ -518,28 +506,40 @@
           "trailer_url": "https://www.youtube.com/watch?v=qMLNwBX_f70"
         },
         {
-          "title": "Moana",
-          "subtitle": "PELÍCULA • 2026 • 1h 55m",
+          "title": "Spider-Man: Sin camino a casa",
+          "subtitle": "PELÍCULA • 2021 • 2h 28m",
           "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 55m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uJNKHZLgnvWqveB4uai0kaWom6M.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
-          "overview": "Moana que quiere ser una viajera marinera. Cuando su isla natal se ve amenazada, Moana debe adentrarse en el mar junto a un semidiós llamado Maui para salvar a su pueblo.",
-          "youtube_id": "qeEYT6tFTWE",
-          "trailer_url": "https://www.youtube.com/watch?v=qeEYT6tFTWE"
+          "year": "2021",
+          "extra_info": "2h 28m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9OGkKMnYgSc0TzSIErcOOiKllrK.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+          "overview": "Peter Parker es desenmascarado y ya no puede separar su vida normal de los altos riesgos de ser un súper héroe. Cuando pide ayuda al Doctor Strange para recuperar su secreto, el hechizo crea un agujero en su mundo, liberando a los villanos más poderosos que han luchado con cualquier Spider-Man, en cualquier universo. Ahora Peter debe de superar su reto más grande, que no solo alterara su propio futuro pero el del multiverso, forzándolo a descubrir lo que realmente significa ser Spider-Man.",
+          "youtube_id": "JAj8EheWN3o",
+          "trailer_url": "https://www.youtube.com/watch?v=JAj8EheWN3o"
         },
         {
-          "title": "Deadpool & Wolverine",
-          "subtitle": "PELÍCULA • 2024 • 2h 8m",
+          "title": "Avatar: Fuego y ceniza",
+          "subtitle": "PELÍCULA • 2025 • 3h 18m",
           "media_type": "PELÍCULA",
-          "year": "2024",
-          "extra_info": "2h 8m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
-          "overview": "Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.",
-          "youtube_id": "V4ZDKt9KICo",
-          "trailer_url": "https://www.youtube.com/watch?v=V4ZDKt9KICo"
+          "year": "2025",
+          "extra_info": "3h 18m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/coJkkPBDeBsYecxoqMnZm8TKlBL.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+          "overview": "Devastados por la guerra contra la RDA y la perdida de su hijo mayor, Jake Sully y Neytiri se enfrentan a una nueva amenaza en Pandora: el pueblo de la ceniza, una violenta tribu Na'vi ávida de poder liderada por los despiadados Varang.",
+          "youtube_id": "z05pKcZwz-U",
+          "trailer_url": "https://www.youtube.com/watch?v=z05pKcZwz-U"
+        },
+        {
+          "title": "Los 4 Fantásticos: Primeros pasos",
+          "subtitle": "PELÍCULA • 2025 • 1h 55m",
+          "media_type": "PELÍCULA",
+          "year": "2025",
+          "extra_info": "1h 55m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+          "overview": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
+          "youtube_id": "5I1dfGgKqXg",
+          "trailer_url": "https://www.youtube.com/watch?v=5I1dfGgKqXg"
         },
         {
           "title": "Backrooms: Sin salida",
@@ -583,18 +583,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=ZloLYKUFuw0"
         },
         {
-          "title": "Perfectos mentirosos",
-          "subtitle": "PELÍCULA • 2026 • 1h 48m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 48m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
-          "overview": "Sigue a Jude Derry en una universidad elitista donde busca desenmascarar los secretos de los poderosos hermanos Cash, mientras se ve envuelta en engaños, tensión y un triángulo amoroso.",
-          "youtube_id": "Om1IDTtPMRA",
-          "trailer_url": "https://www.youtube.com/watch?v=Om1IDTtPMRA"
-        },
-        {
           "title": "La guerra de los mundos",
           "subtitle": "PELÍCULA • 2025 • 1h 31m",
           "media_type": "PELÍCULA",
@@ -605,18 +593,6 @@
           "overview": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
           "youtube_id": "VeXEOwwFFG8",
           "trailer_url": "https://www.youtube.com/watch?v=VeXEOwwFFG8"
-        },
-        {
-          "title": "La noche perdida",
-          "subtitle": "PELÍCULA • 2018 • 1h 41m",
-          "media_type": "PELÍCULA",
-          "year": "2018",
-          "extra_info": "1h 41m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/kSfSkI8UvLXykJJWIpQemY1nCNY.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/z3OgVzd06puEx9KD68T5zzFTrdt.jpg",
-          "overview": "Un hombre mata a su esposa y planea encubrirlo, pero su cadáver desaparece misteriosamente antes de la autopsia. Mientras un detective investiga, el marido insiste en que todo forma parte de un plan más grande y la verdad se vuelve cada vez más incierta.",
-          "youtube_id": "lJA355ncZD4",
-          "trailer_url": "https://www.youtube.com/watch?v=lJA355ncZD4"
         },
         {
           "title": "Rivales en la nieve",
@@ -631,6 +607,18 @@
           "trailer_url": "https://www.youtube.com/watch?v=P29EZ_xWlIQ"
         },
         {
+          "title": "Perfectos mentirosos",
+          "subtitle": "PELÍCULA • 2026 • 1h 48m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 48m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+          "overview": "Sigue a Jude Derry en una universidad elitista donde busca desenmascarar los secretos de los poderosos hermanos Cash, mientras se ve envuelta en engaños, tensión y un triángulo amoroso.",
+          "youtube_id": "Om1IDTtPMRA",
+          "trailer_url": "https://www.youtube.com/watch?v=Om1IDTtPMRA"
+        },
+        {
           "title": "Proyecto Fin del Mundo",
           "subtitle": "PELÍCULA • 2026 • 2h 36m",
           "media_type": "PELÍCULA",
@@ -643,16 +631,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=S7w4cDtHyFQ"
         },
         {
-          "title": "Velocidad y Deseo",
-          "subtitle": "PELÍCULA • 2026 • 1h 43m",
+          "title": "La noche perdida",
+          "subtitle": "PELÍCULA • 2018 • 1h 41m",
           "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 43m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/aSvA1Xat045jh8ck7U626PPkzH1.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
-          "overview": "Una joven mecánica de autos de carreras finge estar comprometida con la estrella más polémica del automovilismo. Oficialmente, es para salvar su reputación, pero en secreto es la oportunidad de ella de volver al volante. Pronto, la mentira amenaza con destruir todo, incluso lo que ya se ha convertido en mucho más que un simple trato…",
-          "youtube_id": "tKZwT35XZ4M",
-          "trailer_url": "https://www.youtube.com/watch?v=tKZwT35XZ4M"
+          "year": "2018",
+          "extra_info": "1h 41m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kSfSkI8UvLXykJJWIpQemY1nCNY.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/z3OgVzd06puEx9KD68T5zzFTrdt.jpg",
+          "overview": "Un hombre mata a su esposa y planea encubrirlo, pero su cadáver desaparece misteriosamente antes de la autopsia. Mientras un detective investiga, el marido insiste en que todo forma parte de un plan más grande y la verdad se vuelve cada vez más incierta.",
+          "youtube_id": "lJA355ncZD4",
+          "trailer_url": "https://www.youtube.com/watch?v=lJA355ncZD4"
         },
         {
           "title": "Interestelar",
@@ -667,6 +655,18 @@
           "trailer_url": "https://www.youtube.com/watch?v=n8xK0DK7H_E"
         },
         {
+          "title": "Velocidad y Deseo",
+          "subtitle": "PELÍCULA • 2026 • 1h 43m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 43m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/aSvA1Xat045jh8ck7U626PPkzH1.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
+          "overview": "Una joven mecánica de autos de carreras finge estar comprometida con la estrella más polémica del automovilismo. Oficialmente, es para salvar su reputación, pero en secreto es la oportunidad de ella de volver al volante. Pronto, la mentira amenaza con destruir todo, incluso lo que ya se ha convertido en mucho más que un simple trato…",
+          "youtube_id": "tKZwT35XZ4M",
+          "trailer_url": "https://www.youtube.com/watch?v=tKZwT35XZ4M"
+        },
+        {
           "title": "Batman: El caballero de la noche",
           "subtitle": "PELÍCULA • 2008 • 2h 32m",
           "media_type": "PELÍCULA",
@@ -675,8 +675,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/vLFCrzI3V4kbze877tP1H7TqppL.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
           "overview": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.",
-          "youtube_id": "dzQtWkpc2-c",
-          "trailer_url": "https://www.youtube.com/watch?v=dzQtWkpc2-c"
+          "youtube_id": "kj7urtvmwrY",
+          "trailer_url": "https://www.youtube.com/watch?v=kj7urtvmwrY"
         }
       ]
     },
@@ -720,18 +720,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=NzbdHV0fPNg"
         },
         {
-          "title": "Snoopy presenta: 12 días de Snoopy",
-          "subtitle": "PELÍCULA • 2026 • 33m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "33m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/bC0Rb0Mls2b493O3ic2IypUFo57.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-          "overview": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
-          "youtube_id": "vFv1tUv8Qrw",
-          "trailer_url": "https://www.youtube.com/watch?v=vFv1tUv8Qrw"
-        },
-        {
           "title": "Spider-Man: Lejos de casa",
           "subtitle": "PELÍCULA • 2019 • 2h 9m",
           "media_type": "PELÍCULA",
@@ -742,6 +730,18 @@
           "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
           "youtube_id": "8MI5d5WXRvM",
           "trailer_url": "https://www.youtube.com/watch?v=8MI5d5WXRvM"
+        },
+        {
+          "title": "Snoopy presenta: 12 días de Snoopy",
+          "subtitle": "PELÍCULA • 2026 • 33m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "33m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bC0Rb0Mls2b493O3ic2IypUFo57.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+          "overview": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
+          "youtube_id": "vFv1tUv8Qrw",
+          "trailer_url": "https://www.youtube.com/watch?v=vFv1tUv8Qrw"
         },
         {
           "title": "Mad Max: Furia en el camino",
@@ -807,6 +807,42 @@
     }
   ],
   "flat_list": [
+    {
+      "title": "Adam-12",
+      "subtitle": "SERIE • 1968 • 7 Temporadas",
+      "media_type": "SERIE",
+      "year": "1968",
+      "extra_info": "7 Temporadas",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jXlPZz943xMbqfp2Ne1OvOWaPo.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/dM6fTSA55edFYGPTc7VOaaz9NdK.jpg",
+      "overview": "Serie de TV (1968-1975). Dos agentes de la policía patrullan la ciudad de Los Angeles: el veterano oficial Pete Malloy y su compañero novato Jim Reed.",
+      "youtube_id": "1szAjPLia4U",
+      "trailer_url": "https://www.youtube.com/watch?v=1szAjPLia4U"
+    },
+    {
+      "title": "El camino del pequeño guerrero",
+      "subtitle": "PELÍCULA • 2026 • 1h 47m",
+      "media_type": "PELÍCULA",
+      "year": "2026",
+      "extra_info": "1h 47m",
+      "poster_url": "https://image.tmdb.org/t/p/w500/90ZboGgICWBdAojHVXyVuMypeko.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "overview": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
+      "youtube_id": "JfWIorton2s",
+      "trailer_url": "https://www.youtube.com/watch?v=JfWIorton2s"
+    },
+    {
+      "title": "Las disculpas de Vicentina",
+      "subtitle": "PELÍCULA • 2026 • 2h 26m",
+      "media_type": "PELÍCULA",
+      "year": "2026",
+      "extra_info": "2h 26m",
+      "poster_url": "https://image.tmdb.org/t/p/w500/cu2zfOeIUz6dpx9x6djXe34714t.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
+      "overview": "A sus 75 años, Vicentina se enfrenta a la muerte de su hijo, un conductor de autobús que provocó una tragedia al precipitarse desde un viaducto. Dado que la investigación apunta a un posible suicidio, se pone en contacto con las familias de las víctimas para ofrecerles sus disculpas y buscar su perdón.",
+      "youtube_id": "Rrs9R7REqs4",
+      "trailer_url": "https://www.youtube.com/watch?v=Rrs9R7REqs4"
+    },
     {
       "title": "Coppola, el representante",
       "subtitle": "SERIE • 2024 • 2 Temporadas",
@@ -876,8 +912,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/7jgWeKWsfKNsP435209TWnv84Ta.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
       "overview": "Desde las barricadas de París hasta las arenas del desierto africano, el pueblo responde al llamado de De Gaulle para liberar su país. Pero, mientras los Aliados deciden el futuro de Francia sin él, la resistencia desafía lo que la Historia parecía haber escrito ya.",
-      "youtube_id": "TXRfaZ6QZ78",
-      "trailer_url": "https://www.youtube.com/watch?v=TXRfaZ6QZ78"
+      "youtube_id": "wONDTU-3HDM",
+      "trailer_url": "https://www.youtube.com/watch?v=wONDTU-3HDM"
     },
     {
       "title": "Tigre De Papel",
@@ -888,8 +924,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "overview": "Dos hermanos persiguen el sueño americano, pero se ven envueltos en una peligrosa trama de la mafia rusa que aterroriza a su familia, poniendo a prueba su vínculo a medida que la traición se hace posible.",
-      "youtube_id": "94lUGnieKu8",
-      "trailer_url": "https://www.youtube.com/watch?v=94lUGnieKu8"
+      "youtube_id": "1TLU8jhKsHg",
+      "trailer_url": "https://www.youtube.com/watch?v=1TLU8jhKsHg"
     },
     {
       "title": "Las Esposas Cazadoras",
@@ -900,8 +936,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
       "overview": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
-      "youtube_id": "UbuwWdp-MG0",
-      "trailer_url": "https://www.youtube.com/watch?v=UbuwWdp-MG0"
+      "youtube_id": "oI7vL0vXZIw",
+      "trailer_url": "https://www.youtube.com/watch?v=oI7vL0vXZIw"
     },
     {
       "title": "The Mosquito Bowl: Un partido en plena guerra",
@@ -924,8 +960,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "overview": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
-      "youtube_id": "OGVBFnWLdmw",
-      "trailer_url": "https://www.youtube.com/watch?v=OGVBFnWLdmw"
+      "youtube_id": "2JM5Z7VCBBY",
+      "trailer_url": "https://www.youtube.com/watch?v=2JM5Z7VCBBY"
     },
     {
       "title": "Scrubs",
@@ -1070,42 +1106,6 @@
       "overview": "La serie documental explora algunas teorías alrededor de la muerte de \"El Gallo de Oro\" que quedaron marcadas por la violencia, el misterio y la ausencia de una verdad definitiva, así como el legado de un artista que sigue vigente en la memoria colectiva mexicana.",
       "youtube_id": "HNmmvryP2DY",
       "trailer_url": "https://www.youtube.com/watch?v=HNmmvryP2DY"
-    },
-    {
-      "title": "Gordon",
-      "subtitle": "SERIE • 2026 • 1 Temporada",
-      "media_type": "SERIE",
-      "year": "2026",
-      "extra_info": "1 Temporada",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg",
-      "overview": "Inspirada en hechos reales, sigue la transformación de Aníbal Gordon (Rodrigo de la Serna), un delincuente común que, sin dejar de delinquir, se convirtió en un implacable agente paraestatal en el marco de la violencia política de la década de los setenta en Argentina.",
-      "youtube_id": "BWs_qLVSNMo",
-      "trailer_url": "https://www.youtube.com/watch?v=BWs_qLVSNMo"
-    },
-    {
-      "title": "Cómo proteger a una estrella",
-      "subtitle": "PELÍCULA • 2026 • 1h 49m",
-      "media_type": "PELÍCULA",
-      "year": "2026",
-      "extra_info": "1h 49m",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "overview": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
-      "youtube_id": "iz9IdB0628s",
-      "trailer_url": "https://www.youtube.com/watch?v=iz9IdB0628s"
-    },
-    {
-      "title": "Coraje, el perro cobarde",
-      "subtitle": "SERIE • 1999 • 4 Temporadas",
-      "media_type": "SERIE",
-      "year": "1999",
-      "extra_info": "4 Temporadas",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6GgsPD43JYdQT1IdwByItdIrr5f.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
-      "overview": "Las extravagantes aventuras de Coraje, un perro cobarde que debe superar sus propios miedos para defender heroicamente a sus desprevenidos dueños, unos granjeros, de todo tipo de peligros, sucesos paranormales y amenazas que acechan sus tierras.",
-      "youtube_id": "5pBHLRTHBT8",
-      "trailer_url": "https://www.youtube.com/watch?v=5pBHLRTHBT8"
     }
   ]
 }
