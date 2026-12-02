@@ -4,6 +4,42 @@
       "category": "Recomendaciones para vos",
       "items": [
         {
+          "title": "Trinity",
+          "subtitle": "SERIE • 2026 • 1 Temporada",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "1 Temporada",
+          "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+          "overview": "El nuevo vínculo entre una heroica oficial naval y el secretario de Defensa la lleva a descubrir una red de secretos que podría vincular al funcionario con una amenaza global.",
+          "youtube_id": "cfZvdzfIyJw",
+          "trailer_url": "https://www.youtube.com/watch?v=cfZvdzfIyJw"
+        },
+        {
+          "title": "Argylle: Agente secreto",
+          "subtitle": "PELÍCULA • 2024 • 2h 19m",
+          "media_type": "PELÍCULA",
+          "year": "2024",
+          "extra_info": "2h 19m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/tshllXJDIctUlD1kMPQdIh37L2V.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/mY3CRicUMaX3Btxv8yspud75UJu.jpg",
+          "overview": "Cuando las tramas de los libros ficticios de Elly Conway, la solitaria autora de una serie de novelas de espionaje bestseller comienzan a reflejar las acciones encubiertas de una organización de espías de la vida real, las noches tranquilas en casa se convierten en cosa del pasado. Acompañada por Aiden, un espía alérgico a los gatos, Elly (mientras lleva a Alfie en su mochila) corre por todo el mundo para estar un paso por delante de los asesinos mientras la línea entre su mundo ficticio y el real comienza a desvanecerse.",
+          "youtube_id": "Ur5DwJiboY0",
+          "trailer_url": "https://www.youtube.com/watch?v=Ur5DwJiboY0"
+        },
+        {
+          "title": "Ángeles inesperados",
+          "subtitle": "PELÍCULA • 2024 • 1h 58m",
+          "media_type": "PELÍCULA",
+          "year": "2024",
+          "extra_info": "1h 58m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/x1jkzJGnerhMrweZsoCVgefPQ0L.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/rBo0yYQTruIYEuXdyCAyVVlNb2H.jpg",
+          "overview": "Inspirada en la historia real de una peluquera que, sin ayuda de nadie, intentó reunir a toda una comunidad para ayudar a un padre viudo a intentar salvar la vida de su pequeña hija gravemente enferma.",
+          "youtube_id": "f853FR8siHY",
+          "trailer_url": "https://www.youtube.com/watch?v=f853FR8siHY"
+        },
+        {
           "title": "The Crow Girl",
           "subtitle": "SERIE • 2025 • 2 Temporadas",
           "media_type": "SERIE",
@@ -12,8 +48,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/9vCFSNwql5Be5W1LrS7hGVZYnbm.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/qNvL8eup1eTFeKXEG402mjxNAzU.jpg",
           "overview": "La detective Jeanette Kihlberg investiga el asesinato de un joven inmigrante enfrentándose a los obstáculos de un fiscal y de un cuerpo de policía. Dos niños más aparecen mutilados y se descubre la existencia de un asesino en serie.",
-          "youtube_id": "Wkbj-jyPX8A",
-          "trailer_url": "https://www.youtube.com/watch?v=Wkbj-jyPX8A"
+          "youtube_id": "--QTn574AYw",
+          "trailer_url": "https://www.youtube.com/watch?v=--QTn574AYw"
         },
         {
           "title": "A.mar, donde el amor teje sus redes",
@@ -70,18 +106,18 @@
           "year": "2026",
           "extra_info": "2h 39m",
           "poster_url": "https://image.tmdb.org/t/p/w500/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
           "overview": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos.",
           "youtube_id": "Mk-IAUhX4IQ",
           "trailer_url": "https://www.youtube.com/watch?v=Mk-IAUhX4IQ"
         },
         {
-          "title": "Quasimodo, l'âme de Paris",
+          "title": "Quasimodo, el alma de París",
           "subtitle": "PELÍCULA • 2026 • 1h 46m",
           "media_type": "PELÍCULA",
           "year": "2026",
           "extra_info": "1h 46m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
           "overview": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
           "youtube_id": "f1gCbWj1LIM",
@@ -178,7 +214,7 @@
           "year": "2026",
           "extra_info": "2h 21m",
           "poster_url": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
           "overview": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia.",
           "youtube_id": "Iy7l-Y2BAwk",
           "trailer_url": "https://www.youtube.com/watch?v=Iy7l-Y2BAwk"
@@ -264,44 +300,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
           "overview": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
-          "youtube_id": "OGVBFnWLdmw",
-          "trailer_url": "https://www.youtube.com/watch?v=OGVBFnWLdmw"
-        },
-        {
-          "title": "Scrubs",
-          "subtitle": "SERIE • 2001 • 9 Temporadas",
-          "media_type": "SERIE",
-          "year": "2001",
-          "extra_info": "9 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
-          "overview": "Scrubs es una comedia disparatada que se centra en la vida de unos internos recién llegados a un hospital académico, narrando en clave humorística su entrada en la medicina real. Sus dudas y contradicciones forman parte de su proceso de aprendizaje, así como hacer frente a sus errores y a tratar a los pacientes. El tono satírico de la serie entronca más con el espíritu de la mítica ‘M.A.S.H’ que con las series de hospitales más convencionales como ‘Urgencias’ o ‘Anatomía de Grey’, mostrando una visión desacomplejada e hilarante de los dramas hospitalarios.",
-          "youtube_id": "zUI_JUwOShE",
-          "trailer_url": "https://www.youtube.com/watch?v=zUI_JUwOShE"
-        },
-        {
-          "title": "DIG",
-          "subtitle": "SERIE • 2026 • 1 Temporada",
-          "media_type": "SERIE",
-          "year": "2026",
-          "extra_info": "1 Temporada",
-          "poster_url": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
-          "overview": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura.",
-          "youtube_id": "sTD1ItRZjJQ",
-          "trailer_url": "https://www.youtube.com/watch?v=sTD1ItRZjJQ"
-        },
-        {
-          "title": "Rivales en la nieve",
-          "subtitle": "PELÍCULA • 2026 • 1h 50m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 50m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-          "overview": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz rivalidad y la transforma en algo inesperado.",
-          "youtube_id": "P29EZ_xWlIQ",
-          "trailer_url": "https://www.youtube.com/watch?v=P29EZ_xWlIQ"
+          "youtube_id": "2JM5Z7VCBBY",
+          "trailer_url": "https://www.youtube.com/watch?v=2JM5Z7VCBBY"
         }
       ]
     },
@@ -321,18 +321,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=aninoDcPWo4"
         },
         {
-          "title": "Hermanastras",
-          "subtitle": "PELÍCULA • 2026 • 1h 47m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 47m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-          "overview": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
-          "youtube_id": "PrUmaqhAN-A",
-          "trailer_url": "https://www.youtube.com/watch?v=PrUmaqhAN-A"
-        },
-        {
           "title": "The Mosquito Bowl: Un partido en plena guerra",
           "subtitle": "PELÍCULA • 2026 • 2h 9m",
           "media_type": "PELÍCULA",
@@ -345,12 +333,24 @@
           "trailer_url": "https://www.youtube.com/watch?v=-NrSorYhpl4"
         },
         {
-          "title": "Quasimodo, l'âme de Paris",
+          "title": "Hermanastras",
+          "subtitle": "PELÍCULA • 2026 • 1h 47m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+          "overview": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+          "youtube_id": "PrUmaqhAN-A",
+          "trailer_url": "https://www.youtube.com/watch?v=PrUmaqhAN-A"
+        },
+        {
+          "title": "Quasimodo, el alma de París",
           "subtitle": "PELÍCULA • 2026 • 1h 46m",
           "media_type": "PELÍCULA",
           "year": "2026",
           "extra_info": "1h 46m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
           "overview": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
           "youtube_id": "f1gCbWj1LIM",
@@ -365,8 +365,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
           "overview": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
-          "youtube_id": "2oUAOVY5ycY",
-          "trailer_url": "https://www.youtube.com/watch?v=2oUAOVY5ycY"
+          "youtube_id": "iz9IdB0628s",
+          "trailer_url": "https://www.youtube.com/watch?v=iz9IdB0628s"
         },
         {
           "title": "No nos rendimos",
@@ -374,7 +374,7 @@
           "media_type": "PELÍCULA",
           "year": "2026",
           "extra_info": "2h 20m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/6cHYHIv2tcUAZsyzUi5Hcwa1IAB.jpg",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
           "overview": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
           "youtube_id": "mhf5E-jyiH0",
@@ -391,18 +391,6 @@
           "overview": "Andy Dufresne es un banquero injustamente encarcelado en la prisión de Shawshank por el asesinato de su esposa y su amante. Dentro de prisión, Andy entabla una amistad con Red, un prisionero con habilidades para conseguir cosas. Estos dos hombres encarcelados se unirán durante años, encontrando consuelo y eventual redención a través de actos de decencia común.",
           "youtube_id": "4u87tmlj4oE",
           "trailer_url": "https://www.youtube.com/watch?v=4u87tmlj4oE"
-        },
-        {
-          "title": "La razón de estar contigo: Una Navidad perfecta",
-          "subtitle": "PELÍCULA • 2026 • 1h 42m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 42m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-          "overview": "Cuando una emergencia médica sacude a la familia Goss, su sabio perro Winstead decide hacer todo lo posible para mantener a sus humanos unidos antes de la Nochebuena.",
-          "youtube_id": "JohzxlqNRso",
-          "trailer_url": "https://www.youtube.com/watch?v=JohzxlqNRso"
         },
         {
           "title": "El viaje de Chihiro",
@@ -427,6 +415,18 @@
           "overview": "Tanto Gi Taek como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo, empieza a recibir clases particulares en casa de Park, las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados impresivibles.",
           "youtube_id": "broPd_xWuTw",
           "trailer_url": "https://www.youtube.com/watch?v=broPd_xWuTw"
+        },
+        {
+          "title": "La razón de estar contigo: Una Navidad perfecta",
+          "subtitle": "PELÍCULA • 2026 • 1h 42m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 42m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+          "overview": "Cuando una emergencia médica sacude a la familia Goss, su sabio perro Winstead decide hacer todo lo posible para mantener a sus humanos unidos antes de la Nochebuena.",
+          "youtube_id": "JohzxlqNRso",
+          "trailer_url": "https://www.youtube.com/watch?v=JohzxlqNRso"
         }
       ]
     },
@@ -482,40 +482,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=4WMuAEQ-LIA"
         },
         {
-          "title": "Avengers: Endgame",
-          "subtitle": "PELÍCULA • 2019 • 3h 0m",
+          "title": "Avengers: Infinity War",
+          "subtitle": "PELÍCULA • 2018 • 2h 29m",
           "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "3h 0m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-          "overview": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
-          "youtube_id": "4WMuAEQ-LIA",
-          "trailer_url": "https://www.youtube.com/watch?v=4WMuAEQ-LIA"
-        },
-        {
-          "title": "Los vengadores",
-          "subtitle": "SERIE • 1961 • 6 Temporadas",
-          "media_type": "SERIE",
-          "year": "1961",
-          "extra_info": "6 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/7D2DosFWqmNc0vfZJPqwY5uIvsR.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/4ZfiaVkh7dhpHJsPGnhTCviDjFC.jpg",
-          "overview": "Esta serie nos muestra a unos vengadores cuya misión será la de afrontar cualquier peligro.",
-          "youtube_id": "qMLNwBX_f70",
-          "trailer_url": "https://www.youtube.com/watch?v=qMLNwBX_f70"
-        },
-        {
-          "title": "Los 4 Fantásticos: Primeros pasos",
-          "subtitle": "PELÍCULA • 2025 • 1h 55m",
-          "media_type": "PELÍCULA",
-          "year": "2025",
-          "extra_info": "1h 55m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-          "overview": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
-          "youtube_id": "5I1dfGgKqXg",
-          "trailer_url": "https://www.youtube.com/watch?v=5I1dfGgKqXg"
+          "year": "2018",
+          "extra_info": "2h 29m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/G7GOAKUjxIjMUVKBhXOviohEB0.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+          "overview": "Los Vengadores y sus aliados deben estar dispuestos a sacrificarlo todo para intentar derrotar al poderoso Thanos antes de que su ataque de devastación y ruina ponga fin al universo.",
+          "youtube_id": "aAoKqx9wb1I",
+          "trailer_url": "https://www.youtube.com/watch?v=aAoKqx9wb1I"
         },
         {
           "title": "Titanic",
@@ -528,6 +504,18 @@
           "overview": "El romance florece entre Jack Dawson y Rose DeWitt Bukater en el esplendoroso transatlántico RMS Titanic. Su amor, como el barco, desafía las olas del destino. Pero cuando el Titanic choca con el iceberg, su historia se convierte en una épica de sacrificio y supervivencia, en la que el amor perdurará más allá de las profundidades del mar.",
           "youtube_id": "Gw3vx3iYDgs",
           "trailer_url": "https://www.youtube.com/watch?v=Gw3vx3iYDgs"
+        },
+        {
+          "title": "Los vengadores",
+          "subtitle": "SERIE • 1961 • 6 Temporadas",
+          "media_type": "SERIE",
+          "year": "1961",
+          "extra_info": "6 Temporadas",
+          "poster_url": "https://image.tmdb.org/t/p/w500/7D2DosFWqmNc0vfZJPqwY5uIvsR.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/4ZfiaVkh7dhpHJsPGnhTCviDjFC.jpg",
+          "overview": "Esta serie nos muestra a unos vengadores cuya misión será la de afrontar cualquier peligro.",
+          "youtube_id": "qMLNwBX_f70",
+          "trailer_url": "https://www.youtube.com/watch?v=qMLNwBX_f70"
         },
         {
           "title": "Spider-Man: Sin camino a casa",
@@ -552,24 +540,24 @@
           "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
           "youtube_id": "3GJp6p_mgPo",
           "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
+        },
+        {
+          "title": "Los 4 Fantásticos: Primeros pasos",
+          "subtitle": "PELÍCULA • 2025 • 1h 55m",
+          "media_type": "PELÍCULA",
+          "year": "2025",
+          "extra_info": "1h 55m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+          "overview": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
+          "youtube_id": "5I1dfGgKqXg",
+          "trailer_url": "https://www.youtube.com/watch?v=5I1dfGgKqXg"
         }
       ]
     },
     {
       "category": "Top 10 Prime Video",
       "items": [
-        {
-          "title": "Apocalipsis Z: Nuevo mundo",
-          "subtitle": "PELÍCULA • 2026 • 1h 36m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 36m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-          "overview": "Secuela de 'Apocalipsis Z: El principio del fin'. La historia nos traslada a unas Islas Canarias que se han convertido en el último refugio de Europa tras el brote del virus TSJ. Cuando una misión especial parte hacia la península en busca de suministros vitales, Roberto (Carlos Alcaide) se une al equipo con dudosas intenciones. La peligrosa operación se transforma en una carrera desesperada por la supervivencia, y Roberto y sus compañeros se encontrarán entre hordas de infectados y lealtades divididas. Entonces surge la eterna pregunta: ¿salvarse uno mismo o arriesgarlo todo para salvar lo poco que queda de humanidad?",
-          "youtube_id": "mOSlem4qjGA",
-          "trailer_url": "https://www.youtube.com/watch?v=mOSlem4qjGA"
-        },
         {
           "title": "La guerra de los mundos",
           "subtitle": "PELÍCULA • 2025 • 1h 31m",
@@ -583,13 +571,25 @@
           "trailer_url": "https://www.youtube.com/watch?v=VeXEOwwFFG8"
         },
         {
+          "title": "Apocalipsis Z: Nuevo mundo",
+          "subtitle": "PELÍCULA • 2026 • 1h 36m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 36m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+          "overview": "Secuela de 'Apocalipsis Z: El principio del fin'. La historia nos traslada a unas Islas Canarias que se han convertido en el último refugio de Europa tras el brote del virus TSJ. Cuando una misión especial parte hacia la península en busca de suministros vitales, Roberto (Carlos Alcaide) se une al equipo con dudosas intenciones. La peligrosa operación se transforma en una carrera desesperada por la supervivencia, y Roberto y sus compañeros se encontrarán entre hordas de infectados y lealtades divididas. Entonces surge la eterna pregunta: ¿salvarse uno mismo o arriesgarlo todo para salvar lo poco que queda de humanidad?",
+          "youtube_id": "mOSlem4qjGA",
+          "trailer_url": "https://www.youtube.com/watch?v=mOSlem4qjGA"
+        },
+        {
           "title": "Proyecto Fin del Mundo",
           "subtitle": "PELÍCULA • 2026 • 2h 36m",
           "media_type": "PELÍCULA",
           "year": "2026",
           "extra_info": "2h 36m",
           "poster_url": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
           "overview": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
           "youtube_id": "S7w4cDtHyFQ",
           "trailer_url": "https://www.youtube.com/watch?v=S7w4cDtHyFQ"
@@ -607,16 +607,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=n8xK0DK7H_E"
         },
         {
-          "title": "Rivales en la nieve",
-          "subtitle": "PELÍCULA • 2026 • 1h 50m",
+          "title": "Batman: El caballero de la noche",
+          "subtitle": "PELÍCULA • 2008 • 2h 32m",
           "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 50m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-          "overview": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz rivalidad y la transforma en algo inesperado.",
-          "youtube_id": "P29EZ_xWlIQ",
-          "trailer_url": "https://www.youtube.com/watch?v=P29EZ_xWlIQ"
+          "year": "2008",
+          "extra_info": "2h 32m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vLFCrzI3V4kbze877tP1H7TqppL.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+          "overview": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.",
+          "youtube_id": "kj7urtvmwrY",
+          "trailer_url": "https://www.youtube.com/watch?v=kj7urtvmwrY"
         },
         {
           "title": "La mangosta",
@@ -631,16 +631,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=ZloLYKUFuw0"
         },
         {
-          "title": "Batman: El caballero de la noche",
-          "subtitle": "PELÍCULA • 2008 • 2h 32m",
+          "title": "Parásitos",
+          "subtitle": "PELÍCULA • 2019 • 2h 12m",
           "media_type": "PELÍCULA",
-          "year": "2008",
-          "extra_info": "2h 32m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/vLFCrzI3V4kbze877tP1H7TqppL.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
-          "overview": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.",
-          "youtube_id": "kj7urtvmwrY",
-          "trailer_url": "https://www.youtube.com/watch?v=kj7urtvmwrY"
+          "year": "2019",
+          "extra_info": "2h 12m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/j4AOjNlhvudYDijiT0lxeHAsPkk.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+          "overview": "Tanto Gi Taek como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo, empieza a recibir clases particulares en casa de Park, las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados impresivibles.",
+          "youtube_id": "broPd_xWuTw",
+          "trailer_url": "https://www.youtube.com/watch?v=broPd_xWuTw"
         },
         {
           "title": "Harry Potter y la piedra filosofal",
@@ -667,16 +667,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
         },
         {
-          "title": "Perfectos mentirosos",
-          "subtitle": "PELÍCULA • 2026 • 1h 48m",
+          "title": "Rivales en la nieve",
+          "subtitle": "PELÍCULA • 2026 • 1h 50m",
           "media_type": "PELÍCULA",
           "year": "2026",
-          "extra_info": "1h 48m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
-          "overview": "Sigue a Jude Derry en una universidad elitista donde busca desenmascarar los secretos de los poderosos hermanos Cash, mientras se ve envuelta en engaños, tensión y un triángulo amoroso.",
-          "youtube_id": "Om1IDTtPMRA",
-          "trailer_url": "https://www.youtube.com/watch?v=Om1IDTtPMRA"
+          "extra_info": "1h 50m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+          "overview": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz rivalidad y la transforma en algo inesperado.",
+          "youtube_id": "P29EZ_xWlIQ",
+          "trailer_url": "https://www.youtube.com/watch?v=P29EZ_xWlIQ"
         }
       ]
     },
@@ -694,6 +694,18 @@
           "overview": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
           "youtube_id": "JfWIorton2s",
           "trailer_url": "https://www.youtube.com/watch?v=JfWIorton2s"
+        },
+        {
+          "title": "Spider-Man: Lejos de casa",
+          "subtitle": "PELÍCULA • 2019 • 2h 9m",
+          "media_type": "PELÍCULA",
+          "year": "2019",
+          "extra_info": "2h 9m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/x4Ldcddhk8jzn3nqeODA8lHNw9M.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
+          "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
+          "youtube_id": "8MI5d5WXRvM",
+          "trailer_url": "https://www.youtube.com/watch?v=8MI5d5WXRvM"
         },
         {
           "title": "Matchbox: La película",
@@ -720,18 +732,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=NzbdHV0fPNg"
         },
         {
-          "title": "Spider-Man: Lejos de casa",
-          "subtitle": "PELÍCULA • 2019 • 2h 9m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "2h 9m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/x4Ldcddhk8jzn3nqeODA8lHNw9M.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
-          "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
-          "youtube_id": "8MI5d5WXRvM",
-          "trailer_url": "https://www.youtube.com/watch?v=8MI5d5WXRvM"
-        },
-        {
           "title": "Mad Max: Furia en el camino",
           "subtitle": "PELÍCULA • 2015 • 2h 0m",
           "media_type": "PELÍCULA",
@@ -742,18 +742,6 @@
           "overview": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una \"guerra de la carretera\" de altas revoluciones... Cuarta entrega de la saga post-apocalíptica que resucita la trilogía que a principios de los ochenta protagonizó Mel Gibson.",
           "youtube_id": "UyqFAle_4aE",
           "trailer_url": "https://www.youtube.com/watch?v=UyqFAle_4aE"
-        },
-        {
-          "title": "Argylle: Agente secreto",
-          "subtitle": "PELÍCULA • 2024 • 2h 19m",
-          "media_type": "PELÍCULA",
-          "year": "2024",
-          "extra_info": "2h 19m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/tshllXJDIctUlD1kMPQdIh37L2V.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/mY3CRicUMaX3Btxv8yspud75UJu.jpg",
-          "overview": "Cuando las tramas de los libros ficticios de Elly Conway, la solitaria autora de una serie de novelas de espionaje bestseller comienzan a reflejar las acciones encubiertas de una organización de espías de la vida real, las noches tranquilas en casa se convierten en cosa del pasado. Acompañada por Aiden, un espía alérgico a los gatos, Elly (mientras lleva a Alfie en su mochila) corre por todo el mundo para estar un paso por delante de los asesinos mientras la línea entre su mundo ficticio y el real comienza a desvanecerse.",
-          "youtube_id": "Ur5DwJiboY0",
-          "trailer_url": "https://www.youtube.com/watch?v=Ur5DwJiboY0"
         },
         {
           "title": "El abismo secreto",
@@ -780,16 +768,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=R2DDDEQ8ceI"
         },
         {
-          "title": "Snoopy presenta: 12 días de Snoopy",
-          "subtitle": "PELÍCULA • 2026 • 33m",
+          "title": "Los asesinos de la luna",
+          "subtitle": "PELÍCULA • 2023 • 3h 26m",
           "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "33m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/bC0Rb0Mls2b493O3ic2IypUFo57.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-          "overview": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
-          "youtube_id": "vFv1tUv8Qrw",
-          "trailer_url": "https://www.youtube.com/watch?v=vFv1tUv8Qrw"
+          "year": "2023",
+          "extra_info": "3h 26m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/yCWQJFm2CJ5PddNxz2Ce9CNeqLT.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
+          "overview": "Ambientada en la década de 1920 en Oklahoma, cuenta la historia de los asesinatos en serie de miembros de la Nación Osage, un pueblo originario rico en petróleo. Una serie de crímenes brutales que llegaron a conocerse como el Reino del terror.",
+          "youtube_id": "qXVsJU0I8u0",
+          "trailer_url": "https://www.youtube.com/watch?v=qXVsJU0I8u0"
         },
         {
           "title": "La propuesta",
@@ -802,11 +790,59 @@
           "overview": "Cuando se entera de que está en peligro de perder su estatus de visado y de ser deportada, la arrogante redactora de libros Margaret Tate obliga a su asistente, Andrew Paxton, a casarse con ella.",
           "youtube_id": "rCs8skCWF98",
           "trailer_url": "https://www.youtube.com/watch?v=rCs8skCWF98"
+        },
+        {
+          "title": "Snoopy presenta: 12 días de Snoopy",
+          "subtitle": "PELÍCULA • 2026 • 33m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "33m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/bC0Rb0Mls2b493O3ic2IypUFo57.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+          "overview": "Ansioso por salir de la lista negra de Santa, Snoopy se esfuerza por ser el beagle más amable del pueblo.",
+          "youtube_id": "vFv1tUv8Qrw",
+          "trailer_url": "https://www.youtube.com/watch?v=vFv1tUv8Qrw"
         }
       ]
     }
   ],
   "flat_list": [
+    {
+      "title": "Trinity",
+      "subtitle": "SERIE • 2026 • 1 Temporada",
+      "media_type": "SERIE",
+      "year": "2026",
+      "extra_info": "1 Temporada",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "overview": "El nuevo vínculo entre una heroica oficial naval y el secretario de Defensa la lleva a descubrir una red de secretos que podría vincular al funcionario con una amenaza global.",
+      "youtube_id": "cfZvdzfIyJw",
+      "trailer_url": "https://www.youtube.com/watch?v=cfZvdzfIyJw"
+    },
+    {
+      "title": "Argylle: Agente secreto",
+      "subtitle": "PELÍCULA • 2024 • 2h 19m",
+      "media_type": "PELÍCULA",
+      "year": "2024",
+      "extra_info": "2h 19m",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tshllXJDIctUlD1kMPQdIh37L2V.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/mY3CRicUMaX3Btxv8yspud75UJu.jpg",
+      "overview": "Cuando las tramas de los libros ficticios de Elly Conway, la solitaria autora de una serie de novelas de espionaje bestseller comienzan a reflejar las acciones encubiertas de una organización de espías de la vida real, las noches tranquilas en casa se convierten en cosa del pasado. Acompañada por Aiden, un espía alérgico a los gatos, Elly (mientras lleva a Alfie en su mochila) corre por todo el mundo para estar un paso por delante de los asesinos mientras la línea entre su mundo ficticio y el real comienza a desvanecerse.",
+      "youtube_id": "Ur5DwJiboY0",
+      "trailer_url": "https://www.youtube.com/watch?v=Ur5DwJiboY0"
+    },
+    {
+      "title": "Ángeles inesperados",
+      "subtitle": "PELÍCULA • 2024 • 1h 58m",
+      "media_type": "PELÍCULA",
+      "year": "2024",
+      "extra_info": "1h 58m",
+      "poster_url": "https://image.tmdb.org/t/p/w500/x1jkzJGnerhMrweZsoCVgefPQ0L.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/rBo0yYQTruIYEuXdyCAyVVlNb2H.jpg",
+      "overview": "Inspirada en la historia real de una peluquera que, sin ayuda de nadie, intentó reunir a toda una comunidad para ayudar a un padre viudo a intentar salvar la vida de su pequeña hija gravemente enferma.",
+      "youtube_id": "f853FR8siHY",
+      "trailer_url": "https://www.youtube.com/watch?v=f853FR8siHY"
+    },
     {
       "title": "The Crow Girl",
       "subtitle": "SERIE • 2025 • 2 Temporadas",
@@ -816,8 +852,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/9vCFSNwql5Be5W1LrS7hGVZYnbm.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/qNvL8eup1eTFeKXEG402mjxNAzU.jpg",
       "overview": "La detective Jeanette Kihlberg investiga el asesinato de un joven inmigrante enfrentándose a los obstáculos de un fiscal y de un cuerpo de policía. Dos niños más aparecen mutilados y se descubre la existencia de un asesino en serie.",
-      "youtube_id": "Wkbj-jyPX8A",
-      "trailer_url": "https://www.youtube.com/watch?v=Wkbj-jyPX8A"
+      "youtube_id": "--QTn574AYw",
+      "trailer_url": "https://www.youtube.com/watch?v=--QTn574AYw"
     },
     {
       "title": "A.mar, donde el amor teje sus redes",
@@ -874,18 +910,18 @@
       "year": "2026",
       "extra_info": "2h 39m",
       "poster_url": "https://image.tmdb.org/t/p/w500/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
       "overview": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos.",
       "youtube_id": "Mk-IAUhX4IQ",
       "trailer_url": "https://www.youtube.com/watch?v=Mk-IAUhX4IQ"
     },
     {
-      "title": "Quasimodo, l'âme de Paris",
+      "title": "Quasimodo, el alma de París",
       "subtitle": "PELÍCULA • 2026 • 1h 46m",
       "media_type": "PELÍCULA",
       "year": "2026",
       "extra_info": "1h 46m",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bde3VFwOQuidv0RnXoOwFFYVOyS.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
       "overview": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
       "youtube_id": "f1gCbWj1LIM",
@@ -982,7 +1018,7 @@
       "year": "2026",
       "extra_info": "2h 21m",
       "poster_url": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
       "overview": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia.",
       "youtube_id": "Iy7l-Y2BAwk",
       "trailer_url": "https://www.youtube.com/watch?v=Iy7l-Y2BAwk"
@@ -1068,44 +1104,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "overview": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
-      "youtube_id": "OGVBFnWLdmw",
-      "trailer_url": "https://www.youtube.com/watch?v=OGVBFnWLdmw"
-    },
-    {
-      "title": "Scrubs",
-      "subtitle": "SERIE • 2001 • 9 Temporadas",
-      "media_type": "SERIE",
-      "year": "2001",
-      "extra_info": "9 Temporadas",
-      "poster_url": "https://image.tmdb.org/t/p/w500/w7ri7byEYLdciSZOwWHj6TUAX7j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
-      "overview": "Scrubs es una comedia disparatada que se centra en la vida de unos internos recién llegados a un hospital académico, narrando en clave humorística su entrada en la medicina real. Sus dudas y contradicciones forman parte de su proceso de aprendizaje, así como hacer frente a sus errores y a tratar a los pacientes. El tono satírico de la serie entronca más con el espíritu de la mítica ‘M.A.S.H’ que con las series de hospitales más convencionales como ‘Urgencias’ o ‘Anatomía de Grey’, mostrando una visión desacomplejada e hilarante de los dramas hospitalarios.",
-      "youtube_id": "zUI_JUwOShE",
-      "trailer_url": "https://www.youtube.com/watch?v=zUI_JUwOShE"
-    },
-    {
-      "title": "DIG",
-      "subtitle": "SERIE • 2026 • 1 Temporada",
-      "media_type": "SERIE",
-      "year": "2026",
-      "extra_info": "1 Temporada",
-      "poster_url": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
-      "overview": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura.",
-      "youtube_id": "sTD1ItRZjJQ",
-      "trailer_url": "https://www.youtube.com/watch?v=sTD1ItRZjJQ"
-    },
-    {
-      "title": "Rivales en la nieve",
-      "subtitle": "PELÍCULA • 2026 • 1h 50m",
-      "media_type": "PELÍCULA",
-      "year": "2026",
-      "extra_info": "1h 50m",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-      "overview": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz rivalidad y la transforma en algo inesperado.",
-      "youtube_id": "P29EZ_xWlIQ",
-      "trailer_url": "https://www.youtube.com/watch?v=P29EZ_xWlIQ"
+      "youtube_id": "2JM5Z7VCBBY",
+      "trailer_url": "https://www.youtube.com/watch?v=2JM5Z7VCBBY"
     }
   ]
 }
