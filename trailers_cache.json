@@ -4,6 +4,42 @@
       "category": "Recomendaciones para vos",
       "items": [
         {
+          "title": "Papás por conveniencia",
+          "subtitle": "SERIE • 2024 • 1 Temporada",
+          "media_type": "SERIE",
+          "year": "2024",
+          "extra_info": "1 Temporada",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uerC0lFDqvOlOjYQRUvqqz2iOIQ.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/skiuEBlxEC8qCk6nLR6fJvSM1JT.jpg",
+          "overview": "Un padre soltero enfrenta muchos desafíos para criar a sus dos hijos. Un día se entera que también es padre de dos adolescentes rebeldes, hijos de una excompañera de la preparatoria convertida en magnate de negocios.",
+          "youtube_id": "_HUAmRJwMrc",
+          "trailer_url": "https://www.youtube.com/watch?v=_HUAmRJwMrc"
+        },
+        {
+          "title": "¡Behemoth! Una vida. En piezas",
+          "subtitle": "PELÍCULA • 2026 • 2h 7m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "2h 7m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+          "overview": "El talentoso violonchelista Alex Serian regresa a su hogar en Los Ángeles después de 20 años de giras. La música, que ha sido el río constante y absorbente de su vida, comienza a llevarlo a una aventura que lo cambiará para siempre.",
+          "youtube_id": "p0dTx_S9PCs",
+          "trailer_url": "https://www.youtube.com/watch?v=p0dTx_S9PCs"
+        },
+        {
+          "title": "சீன்",
+          "subtitle": "PELÍCULA • 2026 • 2h 29m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "2h 29m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+          "overview": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
+          "youtube_id": "HpAhIQ613OE",
+          "trailer_url": "https://www.youtube.com/watch?v=HpAhIQ613OE"
+        },
+        {
           "title": "El crimen de Pazos",
           "subtitle": "SERIE • 2026 • 1 Temporada",
           "media_type": "SERIE",
@@ -21,7 +57,7 @@
           "media_type": "SERIE",
           "year": "2024",
           "extra_info": "2 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/hblEe8GXYlVJFbxNqTQSEo6SM3.jpg",
+          "poster_url": "https://image.tmdb.org/t/p/w500/3PCwSxqRSo9WMYrcWdIK09bqynq.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
           "overview": "Un inspector de policía que ahora trabaja como inspector de restaurantes en el sur de Florida cae en un mundo de codicia y corrupción cuando un turista encuentra un brazo cercenado mientras pescaba. Y, sí, hay un mono.",
           "youtube_id": "fX1S2_kmDmI",
@@ -36,8 +72,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/yLo1vqYnjHA7b41mbQs1JQNd1Hs.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
           "overview": "Luego de una cita a ciegas fallida, Lindsey y Philip se encuentran en Walt Disney World Resort, en donde un deseo de Navidad los lleva de “no quiero volver a verte” a “felices para siempre”.",
-          "youtube_id": "7eHMU9Y1cwo",
-          "trailer_url": "https://www.youtube.com/watch?v=7eHMU9Y1cwo"
+          "youtube_id": "fdLg09p4s6w",
+          "trailer_url": "https://www.youtube.com/watch?v=fdLg09p4s6w"
         },
         {
           "title": "Tierra de Mi Padre",
@@ -266,60 +302,12 @@
           "overview": "Tras el fracaso de una misión de alto perfil, Daniel \"Hondo\" Harrelson sale de su retiro forzoso para liderar una unidad experimental de SWAT de última oportunidad, compuesta por jóvenes reclutas impredecibles y sin experiencia. Hondo debe superar una brecha generacional, lidiar con personalidades contrapuestas y convertir a un escuadrón de forasteros en un equipo capaz de proteger la ciudad y salvar el programa que lo convirtió en quien es.",
           "youtube_id": "WZa9WIJUpwQ",
           "trailer_url": "https://www.youtube.com/watch?v=WZa9WIJUpwQ"
-        },
-        {
-          "title": "Las nuevas desventuras de Cliff Booth",
-          "subtitle": "PELÍCULA • 2026 • 2h 21m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "2h 21m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-          "overview": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia.",
-          "youtube_id": "Iy7l-Y2BAwk",
-          "trailer_url": "https://www.youtube.com/watch?v=Iy7l-Y2BAwk"
-        },
-        {
-          "title": "Caballos lentos",
-          "subtitle": "SERIE • 2022 • 6 Temporadas",
-          "media_type": "SERIE",
-          "year": "2022",
-          "extra_info": "6 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/jnbQWjyWxcCf6DaGQXC5AACHCYv.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-          "overview": "Esta ingeniosa serie de espionaje sigue a un equipo disfuncional de agentes del MI5, y a su insoportable jefe, el famoso Jackson Lamb, mientras exploran el engañoso mundo del espionaje para defender a Inglaterra de perversos enemigos.",
-          "youtube_id": "lBE9aXCZY50",
-          "trailer_url": "https://www.youtube.com/watch?v=lBE9aXCZY50"
-        },
-        {
-          "title": "Sweetpea",
-          "subtitle": "SERIE • 2024 • 2 Temporadas",
-          "media_type": "SERIE",
-          "year": "2024",
-          "extra_info": "2 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
-          "overview": "Rhiannon Lewis no causa mucha impresión – la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
-          "youtube_id": "fLqrB7g_xvg",
-          "trailer_url": "https://www.youtube.com/watch?v=fLqrB7g_xvg"
         }
       ]
     },
     {
       "category": "Top 10 Netflix",
       "items": [
-        {
-          "title": "The Mosquito Bowl: Un partido en plena guerra",
-          "subtitle": "PELÍCULA • 2026 • 2h 9m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "2h 9m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-          "overview": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
-          "youtube_id": "-NrSorYhpl4",
-          "trailer_url": "https://www.youtube.com/watch?v=-NrSorYhpl4"
-        },
         {
           "title": "Hermanastras",
           "subtitle": "PELÍCULA • 2026 • 1h 47m",
@@ -345,16 +333,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=f1gCbWj1LIM"
         },
         {
-          "title": "కల్కి 2898-ఎ.డి",
-          "subtitle": "PELÍCULA • 2024 • 2h 56m",
+          "title": "The Mosquito Bowl: Un partido en plena guerra",
+          "subtitle": "PELÍCULA • 2026 • 2h 9m",
           "media_type": "PELÍCULA",
-          "year": "2024",
-          "extra_info": "2h 56m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
-          "overview": "La historia se desarrolla en un futuro lejano, en el año 2898 AD. El mundo está en caos y decadencia, y una sociedad llamada 'The Complex', formada por la élite y los ricos, tiene acceso a todos los recursos restantes del planeta. Aquellos que no pudieron comprar su entrada en el complejo viven en extensos barrios marginales, donde la comida y el agua son muy escasas.  En este mundo, llega un rayo de esperanza, donde la gente cree que Dios vendrá a rescatarlos en forma de un avatar. Ashwathama, un guerrero inmortal de la era del Mahabharata, busca redención protegiendo al niño que reside en el vientre de Sumathi.  Al mismo tiempo, The Complex intenta capturar a Sumathi, colocando una recompensa por su cabeza. Aquí es donde entra Bhairava, un cazarrecompensas. Él intenta luchar contra Ashwathama y reclamar la recompensa para sí mismo.",
-          "youtube_id": "kQDd1AhGIHk",
-          "trailer_url": "https://www.youtube.com/watch?v=kQDd1AhGIHk"
+          "year": "2026",
+          "extra_info": "2h 9m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+          "overview": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+          "youtube_id": "-NrSorYhpl4",
+          "trailer_url": "https://www.youtube.com/watch?v=-NrSorYhpl4"
         },
         {
           "title": "Cómo proteger a una estrella",
@@ -381,25 +369,13 @@
           "trailer_url": "https://www.youtube.com/watch?v=4u87tmlj4oE"
         },
         {
-          "title": "No nos rendimos",
-          "subtitle": "PELÍCULA • 2026 • 2h 20m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "2h 20m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-          "overview": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
-          "youtube_id": "mhf5E-jyiH0",
-          "trailer_url": "https://www.youtube.com/watch?v=mhf5E-jyiH0"
-        },
-        {
           "title": "El viaje de Chihiro",
           "subtitle": "PELÍCULA • 2001 • 2h 5m",
           "media_type": "PELÍCULA",
           "year": "2001",
           "extra_info": "2h 5m",
           "poster_url": "https://image.tmdb.org/t/p/w500/4TfZdXABpM0j0FIyRSUQDUXxVwV.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
           "overview": "Durante la mudanza de su familia a los suburbios, una huraña niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
           "youtube_id": "5Fgq4Osh6XQ",
           "trailer_url": "https://www.youtube.com/watch?v=5Fgq4Osh6XQ"
@@ -427,6 +403,30 @@
           "overview": "Cuando una emergencia médica sacude a la familia Goss, su sabio perro Winstead decide hacer todo lo posible para mantener a sus humanos unidos antes de la Nochebuena.",
           "youtube_id": "JohzxlqNRso",
           "trailer_url": "https://www.youtube.com/watch?v=JohzxlqNRso"
+        },
+        {
+          "title": "No nos rendimos",
+          "subtitle": "PELÍCULA • 2026 • 2h 20m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "2h 20m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+          "overview": "Cuando una peligrosa banda asalta su remota casa, un veterano atormentado por la culpa debe unir fuerzas con sus nietos, a quienes apenas conoce, para poder sobrevivir.",
+          "youtube_id": "mhf5E-jyiH0",
+          "trailer_url": "https://www.youtube.com/watch?v=mhf5E-jyiH0"
+        },
+        {
+          "title": "In a Holidaze",
+          "subtitle": "PELÍCULA • 2026 • 1h 47m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 47m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/snenScnyZmElBoco92lOuITgl2I.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+          "overview": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+          "youtube_id": "5f1H5Rk9l4o",
+          "trailer_url": "https://www.youtube.com/watch?v=5f1H5Rk9l4o"
         }
       ]
     },
@@ -458,6 +458,18 @@
           "trailer_url": "https://www.youtube.com/watch?v=1kSJ6vLDV0c"
         },
         {
+          "title": "Spider-Man: Sin camino a casa",
+          "subtitle": "PELÍCULA • 2021 • 2h 28m",
+          "media_type": "PELÍCULA",
+          "year": "2021",
+          "extra_info": "2h 28m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/9OGkKMnYgSc0TzSIErcOOiKllrK.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+          "overview": "Peter Parker es desenmascarado y ya no puede separar su vida normal de los altos riesgos de ser un súper héroe. Cuando pide ayuda al Doctor Strange para recuperar su secreto, el hechizo crea un agujero en su mundo, liberando a los villanos más poderosos que han luchado con cualquier Spider-Man, en cualquier universo. Ahora Peter debe de superar su reto más grande, que no solo alterara su propio futuro pero el del multiverso, forzándolo a descubrir lo que realmente significa ser Spider-Man.",
+          "youtube_id": "JAj8EheWN3o",
+          "trailer_url": "https://www.youtube.com/watch?v=JAj8EheWN3o"
+        },
+        {
           "title": "Avengers: Infinity War",
           "subtitle": "PELÍCULA • 2018 • 2h 29m",
           "media_type": "PELÍCULA",
@@ -470,16 +482,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=aAoKqx9wb1I"
         },
         {
-          "title": "Avengers: Endgame",
-          "subtitle": "PELÍCULA • 2019 • 3h 0m",
+          "title": "El señor de los anillos: La comunidad del anillo",
+          "subtitle": "PELÍCULA • 2001 • 2h 59m",
           "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "3h 0m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-          "overview": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
-          "youtube_id": "4WMuAEQ-LIA",
-          "trailer_url": "https://www.youtube.com/watch?v=4WMuAEQ-LIA"
+          "year": "2001",
+          "extra_info": "2h 59m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/c0JBwQgLm5bmXOg8oy7A65g9yf2.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+          "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
+          "youtube_id": "3GJp6p_mgPo",
+          "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
         },
         {
           "title": "Los vengadores",
@@ -494,16 +506,28 @@
           "trailer_url": "https://www.youtube.com/watch?v=qMLNwBX_f70"
         },
         {
-          "title": "Spider-Man: Sin camino a casa",
-          "subtitle": "PELÍCULA • 2021 • 2h 28m",
+          "title": "Los 4 Fantásticos: Primeros pasos",
+          "subtitle": "PELÍCULA • 2025 • 1h 55m",
           "media_type": "PELÍCULA",
-          "year": "2021",
-          "extra_info": "2h 28m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9OGkKMnYgSc0TzSIErcOOiKllrK.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
-          "overview": "Peter Parker es desenmascarado y ya no puede separar su vida normal de los altos riesgos de ser un súper héroe. Cuando pide ayuda al Doctor Strange para recuperar su secreto, el hechizo crea un agujero en su mundo, liberando a los villanos más poderosos que han luchado con cualquier Spider-Man, en cualquier universo. Ahora Peter debe de superar su reto más grande, que no solo alterara su propio futuro pero el del multiverso, forzándolo a descubrir lo que realmente significa ser Spider-Man.",
-          "youtube_id": "JAj8EheWN3o",
-          "trailer_url": "https://www.youtube.com/watch?v=JAj8EheWN3o"
+          "year": "2025",
+          "extra_info": "1h 55m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+          "overview": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
+          "youtube_id": "5I1dfGgKqXg",
+          "trailer_url": "https://www.youtube.com/watch?v=5I1dfGgKqXg"
+        },
+        {
+          "title": "Avengers: Endgame",
+          "subtitle": "PELÍCULA • 2019 • 3h 0m",
+          "media_type": "PELÍCULA",
+          "year": "2019",
+          "extra_info": "3h 0m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+          "overview": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
+          "youtube_id": "4WMuAEQ-LIA",
+          "trailer_url": "https://www.youtube.com/watch?v=4WMuAEQ-LIA"
         },
         {
           "title": "Toy Story 5",
@@ -516,30 +540,6 @@
           "overview": "Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.",
           "youtube_id": "DW8GC9SQ9Xw",
           "trailer_url": "https://www.youtube.com/watch?v=DW8GC9SQ9Xw"
-        },
-        {
-          "title": "El señor de los anillos: La comunidad del anillo",
-          "subtitle": "PELÍCULA • 2001 • 2h 59m",
-          "media_type": "PELÍCULA",
-          "year": "2001",
-          "extra_info": "2h 59m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-          "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
-          "youtube_id": "3GJp6p_mgPo",
-          "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
-        },
-        {
-          "title": "Los 4 Fantásticos: Primeros pasos",
-          "subtitle": "PELÍCULA • 2025 • 1h 55m",
-          "media_type": "PELÍCULA",
-          "year": "2025",
-          "extra_info": "1h 55m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-          "overview": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enigmático heraldo, Silver Surfer.",
-          "youtube_id": "5I1dfGgKqXg",
-          "trailer_url": "https://www.youtube.com/watch?v=5I1dfGgKqXg"
         },
         {
           "title": "Titanic",
@@ -559,6 +559,18 @@
       "category": "Top 10 Prime Video",
       "items": [
         {
+          "title": "Misión bolsa mágica",
+          "subtitle": "PELÍCULA • 2026 • 1h 54m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 54m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/8Hg3gYW2By2LoLtnSLCHPPWtdf2.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+          "overview": "Cuando una duende rebelde que le guarda rencor a Santa se roba la icónica bolsa roja, la Navidad de pronto está en peligro. La noche más importante del año está cada vez más próxima, así que Santa recluta a un ladrón (Ritchson) de su lista de niños malos. Pronto, este forma un equipo de hábiles mentes criminales, y un par de duendes y renos, para lograr el atraco más inesperado de sus vidas.",
+          "youtube_id": "B6EfnnprjxE",
+          "trailer_url": "https://www.youtube.com/watch?v=B6EfnnprjxE"
+        },
+        {
           "title": "La guerra de los mundos",
           "subtitle": "PELÍCULA • 2025 • 1h 31m",
           "media_type": "PELÍCULA",
@@ -569,42 +581,6 @@
           "overview": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
           "youtube_id": "VeXEOwwFFG8",
           "trailer_url": "https://www.youtube.com/watch?v=VeXEOwwFFG8"
-        },
-        {
-          "title": "Los juegos del hambre: En llamas",
-          "subtitle": "PELÍCULA • 2013 • 2h 26m",
-          "media_type": "PELÍCULA",
-          "year": "2013",
-          "extra_info": "2h 26m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/3FAZBvsZQFuqJHnWZcrUUtKLEJ3.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-          "overview": "Cuando Katniss Everdeen regresa sana y salva a casa tras ganar la 74ª edición anual de los Juegos del Hambre, junto a su compañero tributo Peeta Mellark. Ganar significa tener que dejar atrás a su familia y amigos, para emprender una \"Gira de la Victoria\" por los diferentes distritos. Por el camino, Katniss se da cuenta de que está comenzando a gestarse una rebelión, pero el Capitolio sigue manteniéndolo todo perfectamente bajo control, mientras el presidente Snow prepara la 75ª edición anual de los Juegos del Hambre (El Vasallaje de los Veinticinco), una competición que podría cambiar Panem para siempre...",
-          "youtube_id": "0KKwAWsh9TQ",
-          "trailer_url": "https://www.youtube.com/watch?v=0KKwAWsh9TQ"
-        },
-        {
-          "title": "Proyecto Fin del Mundo",
-          "subtitle": "PELÍCULA • 2026 • 2h 36m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "2h 36m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-          "overview": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
-          "youtube_id": "S7w4cDtHyFQ",
-          "trailer_url": "https://www.youtube.com/watch?v=S7w4cDtHyFQ"
-        },
-        {
-          "title": "Apocalipsis Z: Nuevo mundo",
-          "subtitle": "PELÍCULA • 2026 • 1h 36m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 36m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-          "overview": "Secuela de 'Apocalipsis Z: El principio del fin'. La historia nos traslada a unas Islas Canarias que se han convertido en el último refugio de Europa tras el brote del virus TSJ. Cuando una misión especial parte hacia la península en busca de suministros vitales, Roberto (Carlos Alcaide) se une al equipo con dudosas intenciones. La peligrosa operación se transforma en una carrera desesperada por la supervivencia, y Roberto y sus compañeros se encontrarán entre hordas de infectados y lealtades divididas. Entonces surge la eterna pregunta: ¿salvarse uno mismo o arriesgarlo todo para salvar lo poco que queda de humanidad?",
-          "youtube_id": "mOSlem4qjGA",
-          "trailer_url": "https://www.youtube.com/watch?v=mOSlem4qjGA"
         },
         {
           "title": "Interestelar",
@@ -619,6 +595,54 @@
           "trailer_url": "https://www.youtube.com/watch?v=n8xK0DK7H_E"
         },
         {
+          "title": "Proyecto Fin del Mundo",
+          "subtitle": "PELÍCULA • 2026 • 2h 36m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "2h 36m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+          "overview": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
+          "youtube_id": "S7w4cDtHyFQ",
+          "trailer_url": "https://www.youtube.com/watch?v=S7w4cDtHyFQ"
+        },
+        {
+          "title": "Los juegos del hambre: En llamas",
+          "subtitle": "PELÍCULA • 2013 • 2h 26m",
+          "media_type": "PELÍCULA",
+          "year": "2013",
+          "extra_info": "2h 26m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/3FAZBvsZQFuqJHnWZcrUUtKLEJ3.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+          "overview": "Cuando Katniss Everdeen regresa sana y salva a casa tras ganar la 74ª edición anual de los Juegos del Hambre, junto a su compañero tributo Peeta Mellark. Ganar significa tener que dejar atrás a su familia y amigos, para emprender una \"Gira de la Victoria\" por los diferentes distritos. Por el camino, Katniss se da cuenta de que está comenzando a gestarse una rebelión, pero el Capitolio sigue manteniéndolo todo perfectamente bajo control, mientras el presidente Snow prepara la 75ª edición anual de los Juegos del Hambre (El Vasallaje de los Veinticinco), una competición que podría cambiar Panem para siempre...",
+          "youtube_id": "0KKwAWsh9TQ",
+          "trailer_url": "https://www.youtube.com/watch?v=0KKwAWsh9TQ"
+        },
+        {
+          "title": "Apocalipsis Z: Nuevo mundo",
+          "subtitle": "PELÍCULA • 2026 • 1h 36m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "1h 36m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+          "overview": "Secuela de 'Apocalipsis Z: El principio del fin'. La historia nos traslada a unas Islas Canarias que se han convertido en el último refugio de Europa tras el brote del virus TSJ. Cuando una misión especial parte hacia la península en busca de suministros vitales, Roberto (Carlos Alcaide) se une al equipo con dudosas intenciones. La peligrosa operación se transforma en una carrera desesperada por la supervivencia, y Roberto y sus compañeros se encontrarán entre hordas de infectados y lealtades divididas. Entonces surge la eterna pregunta: ¿salvarse uno mismo o arriesgarlo todo para salvar lo poco que queda de humanidad?",
+          "youtube_id": "mOSlem4qjGA",
+          "trailer_url": "https://www.youtube.com/watch?v=mOSlem4qjGA"
+        },
+        {
+          "title": "Batman: El caballero de la noche",
+          "subtitle": "PELÍCULA • 2008 • 2h 32m",
+          "media_type": "PELÍCULA",
+          "year": "2008",
+          "extra_info": "2h 32m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/vLFCrzI3V4kbze877tP1H7TqppL.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+          "overview": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.",
+          "youtube_id": "dzQtWkpc2-c",
+          "trailer_url": "https://www.youtube.com/watch?v=dzQtWkpc2-c"
+        },
+        {
           "title": "Los juegos del hambre: Sinsajo - Parte 1",
           "subtitle": "PELÍCULA • 2014 • 2h 2m",
           "media_type": "PELÍCULA",
@@ -631,16 +655,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=N--eptTz7lw"
         },
         {
-          "title": "Batman: El caballero de la noche",
-          "subtitle": "PELÍCULA • 2008 • 2h 32m",
+          "title": "El señor de los anillos: La comunidad del anillo",
+          "subtitle": "PELÍCULA • 2001 • 2h 59m",
           "media_type": "PELÍCULA",
-          "year": "2008",
-          "extra_info": "2h 32m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/vLFCrzI3V4kbze877tP1H7TqppL.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
-          "overview": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.",
-          "youtube_id": "kj7urtvmwrY",
-          "trailer_url": "https://www.youtube.com/watch?v=kj7urtvmwrY"
+          "year": "2001",
+          "extra_info": "2h 59m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/c0JBwQgLm5bmXOg8oy7A65g9yf2.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+          "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
+          "youtube_id": "3GJp6p_mgPo",
+          "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
         },
         {
           "title": "Harry Potter y la piedra filosofal",
@@ -653,30 +677,6 @@
           "overview": "Al cumplir los once años, Harry Potter descubre que es un mago y que es hijo de dos destacados hechiceros. Mientras estudia en la escuela Hogwarts de Magia y Hechicería, poco a poco descubre más la verdad sobre la muerte de sus padres hechiceros.",
           "youtube_id": "ZgrCZVjPg9g",
           "trailer_url": "https://www.youtube.com/watch?v=ZgrCZVjPg9g"
-        },
-        {
-          "title": "Parásitos",
-          "subtitle": "PELÍCULA • 2019 • 2h 12m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "2h 12m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/j4AOjNlhvudYDijiT0lxeHAsPkk.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
-          "overview": "Tanto Gi Taek como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo, empieza a recibir clases particulares en casa de Park, las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados impresivibles.",
-          "youtube_id": "broPd_xWuTw",
-          "trailer_url": "https://www.youtube.com/watch?v=broPd_xWuTw"
-        },
-        {
-          "title": "El señor de los anillos: La comunidad del anillo",
-          "subtitle": "PELÍCULA • 2001 • 2h 59m",
-          "media_type": "PELÍCULA",
-          "year": "2001",
-          "extra_info": "2h 59m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-          "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
-          "youtube_id": "3GJp6p_mgPo",
-          "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
         }
       ]
     },
@@ -696,18 +696,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=JfWIorton2s"
         },
         {
-          "title": "Spider-Man: Lejos de casa",
-          "subtitle": "PELÍCULA • 2019 • 2h 9m",
-          "media_type": "PELÍCULA",
-          "year": "2019",
-          "extra_info": "2h 9m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/x4Ldcddhk8jzn3nqeODA8lHNw9M.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
-          "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
-          "youtube_id": "8MI5d5WXRvM",
-          "trailer_url": "https://www.youtube.com/watch?v=8MI5d5WXRvM"
-        },
-        {
           "title": "Mad Max: Furia en el camino",
           "subtitle": "PELÍCULA • 2015 • 2h 0m",
           "media_type": "PELÍCULA",
@@ -718,6 +706,18 @@
           "overview": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una \"guerra de la carretera\" de altas revoluciones... Cuarta entrega de la saga post-apocalíptica que resucita la trilogía que a principios de los ochenta protagonizó Mel Gibson.",
           "youtube_id": "UyqFAle_4aE",
           "trailer_url": "https://www.youtube.com/watch?v=UyqFAle_4aE"
+        },
+        {
+          "title": "Spider-Man: Lejos de casa",
+          "subtitle": "PELÍCULA • 2019 • 2h 9m",
+          "media_type": "PELÍCULA",
+          "year": "2019",
+          "extra_info": "2h 9m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/x4Ldcddhk8jzn3nqeODA8lHNw9M.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
+          "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
+          "youtube_id": "8MI5d5WXRvM",
+          "trailer_url": "https://www.youtube.com/watch?v=8MI5d5WXRvM"
         },
         {
           "title": "F1 la película",
@@ -732,18 +732,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=NzbdHV0fPNg"
         },
         {
-          "title": "Matchbox: La película",
-          "subtitle": "PELÍCULA • 2026 • 2h 7m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "2h 7m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/ev2GnYar3LUyui8sOu4gqeMXvLi.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
-          "overview": "Cuando un grupo de antiguos amigos de la infancia reconecta, su reunión da un giro inesperado al descubrir un complot internacional y darse cuenta de que deben salvar al mundo.",
-          "youtube_id": "0FHKfPfj6-Q",
-          "trailer_url": "https://www.youtube.com/watch?v=0FHKfPfj6-Q"
-        },
-        {
           "title": "El abismo secreto",
           "subtitle": "PELÍCULA • 2025 • 2h 8m",
           "media_type": "PELÍCULA",
@@ -756,16 +744,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=3QbfHIKyd4I"
         },
         {
-          "title": "Ready Player One: Comienza el juego",
-          "subtitle": "PELÍCULA • 2018 • 2h 20m",
+          "title": "Matchbox: La película",
+          "subtitle": "PELÍCULA • 2026 • 2h 7m",
           "media_type": "PELÍCULA",
-          "year": "2018",
-          "extra_info": "2h 20m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/fdfE1EtrGgfjxOMaPZ2FBrgMIgG.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg",
-          "overview": "La historia sucede en 2045, con el mundo al borde del caos y el colapso. Pero la gente encuentra la salvación en OASIS, universo expansivo de realidad virtual creado por el brillante y excéntrico James Halliday. Halliday muere y su inmensa fortuna será heredada por la primera persona que encuentre un huevo de Pascua digital que él escondió en algún lugar de OASIS... y así se detona una competencia que engancha al mundo entero. Cuando Wade Watts un joven e improbable héroe decide unirse a la competencia, se ve arrastrado dentro de una vertiginosa cacería de tesoros que distrosiona la realidad a través de un universo fantástico de misterio, exploración y peligro.",
-          "youtube_id": "R2DDDEQ8ceI",
-          "trailer_url": "https://www.youtube.com/watch?v=R2DDDEQ8ceI"
+          "year": "2026",
+          "extra_info": "2h 7m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ev2GnYar3LUyui8sOu4gqeMXvLi.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+          "overview": "Cuando un grupo de antiguos amigos de la infancia reconecta, su reunión da un giro inesperado al descubrir un complot internacional y darse cuenta de que deben salvar al mundo.",
+          "youtube_id": "0FHKfPfj6-Q",
+          "trailer_url": "https://www.youtube.com/watch?v=0FHKfPfj6-Q"
         },
         {
           "title": "Los asesinos de la luna",
@@ -780,6 +768,18 @@
           "trailer_url": "https://www.youtube.com/watch?v=qXVsJU0I8u0"
         },
         {
+          "title": "Ready Player One: Comienza el juego",
+          "subtitle": "PELÍCULA • 2018 • 2h 20m",
+          "media_type": "PELÍCULA",
+          "year": "2018",
+          "extra_info": "2h 20m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fdfE1EtrGgfjxOMaPZ2FBrgMIgG.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg",
+          "overview": "La historia sucede en 2045, con el mundo al borde del caos y el colapso. Pero la gente encuentra la salvación en OASIS, universo expansivo de realidad virtual creado por el brillante y excéntrico James Halliday. Halliday muere y su inmensa fortuna será heredada por la primera persona que encuentre un huevo de Pascua digital que él escondió en algún lugar de OASIS... y así se detona una competencia que engancha al mundo entero. Cuando Wade Watts un joven e improbable héroe decide unirse a la competencia, se ve arrastrado dentro de una vertiginosa cacería de tesoros que distrosiona la realidad a través de un universo fantástico de misterio, exploración y peligro.",
+          "youtube_id": "R2DDDEQ8ceI",
+          "trailer_url": "https://www.youtube.com/watch?v=R2DDDEQ8ceI"
+        },
+        {
           "title": "Hombres de negro",
           "subtitle": "PELÍCULA • 1997 • 1h 38m",
           "media_type": "PELÍCULA",
@@ -792,21 +792,57 @@
           "trailer_url": "https://www.youtube.com/watch?v=j9ReysSdQzc"
         },
         {
-          "title": "La propuesta",
-          "subtitle": "PELÍCULA • 2009 • 1h 48m",
+          "title": "Minority report: Sentencia previa",
+          "subtitle": "PELÍCULA • 2002 • 2h 26m",
           "media_type": "PELÍCULA",
-          "year": "2009",
-          "extra_info": "1h 48m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/7pSdQ7KngvmwtqAgdGFTl5W4fWE.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/ojgXOhVi9Yk8irDpRfDkIzdD1LK.jpg",
-          "overview": "Cuando se entera de que está en peligro de perder su estatus de visado y de ser deportada, la arrogante redactora de libros Margaret Tate obliga a su asistente, Andrew Paxton, a casarse con ella.",
-          "youtube_id": "rCs8skCWF98",
-          "trailer_url": "https://www.youtube.com/watch?v=rCs8skCWF98"
+          "year": "2002",
+          "extra_info": "2h 26m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ukf9sfNhqqlWHd3dwUprXgGGI0q.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+          "overview": "Washington DC, año 2054. La policía utiliza tecnología psíquica para arrestar y enjuiciar a los asesinos antes de que cometan un crimen. El futuro se puede predecir y los culpables son detenidos por la unidad de élite Precrime antes de que puedan delinquir. Las pruebas se basan en los \"precogs\", tres seres psíquicos cuyas visiones sobre los asesinatos nunca han fallado.",
+          "youtube_id": "w-8QdHA5E0Y",
+          "trailer_url": "https://www.youtube.com/watch?v=w-8QdHA5E0Y"
         }
       ]
     }
   ],
   "flat_list": [
+    {
+      "title": "Papás por conveniencia",
+      "subtitle": "SERIE • 2024 • 1 Temporada",
+      "media_type": "SERIE",
+      "year": "2024",
+      "extra_info": "1 Temporada",
+      "poster_url": "https://image.tmdb.org/t/p/w500/uerC0lFDqvOlOjYQRUvqqz2iOIQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/skiuEBlxEC8qCk6nLR6fJvSM1JT.jpg",
+      "overview": "Un padre soltero enfrenta muchos desafíos para criar a sus dos hijos. Un día se entera que también es padre de dos adolescentes rebeldes, hijos de una excompañera de la preparatoria convertida en magnate de negocios.",
+      "youtube_id": "_HUAmRJwMrc",
+      "trailer_url": "https://www.youtube.com/watch?v=_HUAmRJwMrc"
+    },
+    {
+      "title": "¡Behemoth! Una vida. En piezas",
+      "subtitle": "PELÍCULA • 2026 • 2h 7m",
+      "media_type": "PELÍCULA",
+      "year": "2026",
+      "extra_info": "2h 7m",
+      "poster_url": "https://image.tmdb.org/t/p/w500/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "overview": "El talentoso violonchelista Alex Serian regresa a su hogar en Los Ángeles después de 20 años de giras. La música, que ha sido el río constante y absorbente de su vida, comienza a llevarlo a una aventura que lo cambiará para siempre.",
+      "youtube_id": "p0dTx_S9PCs",
+      "trailer_url": "https://www.youtube.com/watch?v=p0dTx_S9PCs"
+    },
+    {
+      "title": "சீன்",
+      "subtitle": "PELÍCULA • 2026 • 2h 29m",
+      "media_type": "PELÍCULA",
+      "year": "2026",
+      "extra_info": "2h 29m",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+      "overview": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
+      "youtube_id": "HpAhIQ613OE",
+      "trailer_url": "https://www.youtube.com/watch?v=HpAhIQ613OE"
+    },
     {
       "title": "El crimen de Pazos",
       "subtitle": "SERIE • 2026 • 1 Temporada",
@@ -825,7 +861,7 @@
       "media_type": "SERIE",
       "year": "2024",
       "extra_info": "2 Temporadas",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hblEe8GXYlVJFbxNqTQSEo6SM3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3PCwSxqRSo9WMYrcWdIK09bqynq.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
       "overview": "Un inspector de policía que ahora trabaja como inspector de restaurantes en el sur de Florida cae en un mundo de codicia y corrupción cuando un turista encuentra un brazo cercenado mientras pescaba. Y, sí, hay un mono.",
       "youtube_id": "fX1S2_kmDmI",
@@ -840,8 +876,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/yLo1vqYnjHA7b41mbQs1JQNd1Hs.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
       "overview": "Luego de una cita a ciegas fallida, Lindsey y Philip se encuentran en Walt Disney World Resort, en donde un deseo de Navidad los lleva de “no quiero volver a verte” a “felices para siempre”.",
-      "youtube_id": "7eHMU9Y1cwo",
-      "trailer_url": "https://www.youtube.com/watch?v=7eHMU9Y1cwo"
+      "youtube_id": "fdLg09p4s6w",
+      "trailer_url": "https://www.youtube.com/watch?v=fdLg09p4s6w"
     },
     {
       "title": "Tierra de Mi Padre",
@@ -1070,42 +1106,6 @@
       "overview": "Tras el fracaso de una misión de alto perfil, Daniel \"Hondo\" Harrelson sale de su retiro forzoso para liderar una unidad experimental de SWAT de última oportunidad, compuesta por jóvenes reclutas impredecibles y sin experiencia. Hondo debe superar una brecha generacional, lidiar con personalidades contrapuestas y convertir a un escuadrón de forasteros en un equipo capaz de proteger la ciudad y salvar el programa que lo convirtió en quien es.",
       "youtube_id": "WZa9WIJUpwQ",
       "trailer_url": "https://www.youtube.com/watch?v=WZa9WIJUpwQ"
-    },
-    {
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "subtitle": "PELÍCULA • 2026 • 2h 21m",
-      "media_type": "PELÍCULA",
-      "year": "2026",
-      "extra_info": "2h 21m",
-      "poster_url": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-      "overview": "Ocho años después de los sucesos de Érase una vez en... Hollywood, Cliff Booth regresa a un Los Ángeles en plena transformación. Ahora, trabajando como intermediario en las sombras del sistema de estudios de Hollywood, Cliff se ve envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrá a prueba todo lo que sabe sobre lealtad y supervivencia.",
-      "youtube_id": "Iy7l-Y2BAwk",
-      "trailer_url": "https://www.youtube.com/watch?v=Iy7l-Y2BAwk"
-    },
-    {
-      "title": "Caballos lentos",
-      "subtitle": "SERIE • 2022 • 6 Temporadas",
-      "media_type": "SERIE",
-      "year": "2022",
-      "extra_info": "6 Temporadas",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jnbQWjyWxcCf6DaGQXC5AACHCYv.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-      "overview": "Esta ingeniosa serie de espionaje sigue a un equipo disfuncional de agentes del MI5, y a su insoportable jefe, el famoso Jackson Lamb, mientras exploran el engañoso mundo del espionaje para defender a Inglaterra de perversos enemigos.",
-      "youtube_id": "lBE9aXCZY50",
-      "trailer_url": "https://www.youtube.com/watch?v=lBE9aXCZY50"
-    },
-    {
-      "title": "Sweetpea",
-      "subtitle": "SERIE • 2024 • 2 Temporadas",
-      "media_type": "SERIE",
-      "year": "2024",
-      "extra_info": "2 Temporadas",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
-      "overview": "Rhiannon Lewis no causa mucha impresión – la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
-      "youtube_id": "fLqrB7g_xvg",
-      "trailer_url": "https://www.youtube.com/watch?v=fLqrB7g_xvg"
     }
   ]
 }
