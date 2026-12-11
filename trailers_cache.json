@@ -4,6 +4,42 @@
       "category": "Recomendaciones para vos",
       "items": [
         {
+          "title": "Todo el amor que guardamos",
+          "subtitle": "SERIE • 2026 • 1 Temporada",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "1 Temporada",
+          "poster_url": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg",
+          "overview": "Sikandar, un estudiante de Derecho de Harvard, vive un suceso que le cambia la vida y le lleva a mantener a los demás a distancia. Liza es una artista con mucho talento que rebosa vitalidad, pero que tiene un pasado turbulento. Ambos se conocen en Italia.",
+          "youtube_id": "XCSFcFlkL5s",
+          "trailer_url": "https://www.youtube.com/watch?v=XCSFcFlkL5s"
+        },
+        {
+          "title": "Cómo robar un banco",
+          "subtitle": "PELÍCULA • 2026 • 2h 2m",
+          "media_type": "PELÍCULA",
+          "year": "2026",
+          "extra_info": "2h 2m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/iHqjtNxzLmfWei4poUdckHmsBBz.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+          "overview": "Una banda de ladrones expertos en redes sociales transmite en vivo sus audaces robos bancarios, sin darse cuenta de que la fama viral que están ganando los ha puesto en la mira de un veterano agente del FBI y una brillante ingeniera de software. A pesar de que este dúo fuera de lo común los sigue cada vez más de cerca, la organización criminal lleva sus límites al extremo, arriesgándolo todo por sus ideales y por el golpe más ambicioso de sus vidas hasta ahora.",
+          "youtube_id": "-TpX_TMQTWw",
+          "trailer_url": "https://www.youtube.com/watch?v=-TpX_TMQTWw"
+        },
+        {
+          "title": "NCIS: New York",
+          "subtitle": "SERIE • 2026 • 1 Temporada",
+          "media_type": "SERIE",
+          "year": "2026",
+          "extra_info": "1 Temporada",
+          "poster_url": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+          "overview": "El legendario agente del NCIS Sam Hanna regresa a la oficina local de su ciudad natal en Nueva York y se une a un agente rebelde para dirigir un nuevo equipo en misiones de alto riesgo destinadas a defender una de las ciudades y puertos más importantes del mundo.",
+          "youtube_id": "ZwMs49p4fo4",
+          "trailer_url": "https://www.youtube.com/watch?v=ZwMs49p4fo4"
+        },
+        {
           "title": "World War II: Behind Enemy Lines",
           "subtitle": "SERIE • 2026 • 1 Temporada",
           "media_type": "SERIE",
@@ -60,8 +96,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/yTn41duVqEmiBimV3itSyOpUPnU.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
           "overview": "1982. Cuando secuestran a la matriarca de una cadena de hoteles neerlandesa, su familia hace un intento desesperado por liberarla. Inspirada en una historia real.",
-          "youtube_id": "XWwGKye9aMw",
-          "trailer_url": "https://www.youtube.com/watch?v=XWwGKye9aMw"
+          "youtube_id": "JrATMknOhmA",
+          "trailer_url": "https://www.youtube.com/watch?v=JrATMknOhmA"
         },
         {
           "title": "La ley de Alicia",
@@ -120,8 +156,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/pdMyjet825NClkQFC5b6GSp3og5.jpg",
           "overview": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
-          "youtube_id": "z6MnZ3Em2go",
-          "trailer_url": "https://www.youtube.com/watch?v=z6MnZ3Em2go"
+          "youtube_id": "HuG9NsRueik",
+          "trailer_url": "https://www.youtube.com/watch?v=HuG9NsRueik"
         },
         {
           "title": "Flash Gordon",
@@ -144,8 +180,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
           "overview": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
-          "youtube_id": "qfyjbS1oC6k",
-          "trailer_url": "https://www.youtube.com/watch?v=qfyjbS1oC6k"
+          "youtube_id": "GceqsRFDsbQ",
+          "trailer_url": "https://www.youtube.com/watch?v=GceqsRFDsbQ"
         },
         {
           "title": "Atrapada en las vacaciones",
@@ -173,13 +209,13 @@
         },
         {
           "title": "Orgullo y prejuicio",
-          "subtitle": "SERIE • 2026 • 1 Temporada",
+          "subtitle": "SERIE • 1995 • 1 Temporada",
           "media_type": "SERIE",
-          "year": "2026",
+          "year": "1995",
           "extra_info": "1 Temporada",
-          "poster_url": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-          "overview": "Las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy en esta fiel pero innovadora adaptación de la clásica novela.",
+          "poster_url": "https://image.tmdb.org/t/p/w500/fKUTpRxv1mnedNtHTufzWR37WkA.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/6d1yCaiI7AexmtGX2vORqEbZ0oV.jpg",
+          "overview": "Miniserie de TV de 6 episodios. Adaptación en formato miniserie de la famosa novela de Jane Austen ambientada a comienzos del siglo XIX, en la que los prejuicios y las diferencias sociales constituyen un obstáculo casi insalvable en las relaciones amorosas.",
           "youtube_id": "JrZuEkH4dhE",
           "trailer_url": "https://www.youtube.com/watch?v=JrZuEkH4dhE"
         },
@@ -214,10 +250,10 @@
           "year": "2026",
           "extra_info": "1h 34m",
           "poster_url": "https://image.tmdb.org/t/p/w500/lcN6FRm3AXaUEj4FDiZ9z1HTd7p.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
           "overview": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-          "youtube_id": "pbCv4Dhto54",
-          "trailer_url": "https://www.youtube.com/watch?v=pbCv4Dhto54"
+          "youtube_id": "x0TsjknSwrA",
+          "trailer_url": "https://www.youtube.com/watch?v=x0TsjknSwrA"
         },
         {
           "title": "Papás por conveniencia",
@@ -252,8 +288,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
           "overview": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
-          "youtube_id": "4DJ6tCgoaso",
-          "trailer_url": "https://www.youtube.com/watch?v=4DJ6tCgoaso"
+          "youtube_id": "HpAhIQ613OE",
+          "trailer_url": "https://www.youtube.com/watch?v=HpAhIQ613OE"
         },
         {
           "title": "El crimen de Pazos",
@@ -266,42 +302,6 @@
           "overview": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Aniceto es el autor del crimen, se enfrenta a un sistema que le parece que no está dispuesto a escuchar sus advertencias ni a proteger a la víctima. Con Aniceto en libertad y la vida de Irene pendiendo de un hilo, ¿saldrá la verdad a la luz antes de que sea demasiado tarde?",
           "youtube_id": "P4aTWHEquos",
           "trailer_url": "https://www.youtube.com/watch?v=P4aTWHEquos"
-        },
-        {
-          "title": "Bad Monkey: Negocios turbios",
-          "subtitle": "SERIE • 2024 • 2 Temporadas",
-          "media_type": "SERIE",
-          "year": "2024",
-          "extra_info": "2 Temporadas",
-          "poster_url": "https://image.tmdb.org/t/p/w500/3PCwSxqRSo9WMYrcWdIK09bqynq.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-          "overview": "Un inspector de policía que ahora trabaja como inspector de restaurantes en el sur de Florida cae en un mundo de codicia y corrupción cuando un turista encuentra un brazo cercenado mientras pescaba. Y, sí, hay un mono.",
-          "youtube_id": "fX1S2_kmDmI",
-          "trailer_url": "https://www.youtube.com/watch?v=fX1S2_kmDmI"
-        },
-        {
-          "title": "Un deseo de Navidad en Walt Disney World",
-          "subtitle": "PELÍCULA • 2026 • 1h 25m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 25m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/yLo1vqYnjHA7b41mbQs1JQNd1Hs.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-          "overview": "Luego de una cita a ciegas fallida, Lindsey y Philip se encuentran en Walt Disney World Resort, en donde un deseo de Navidad los lleva de “no quiero volver a verte” a “felices para siempre”.",
-          "youtube_id": "CdDxYZkCj6c",
-          "trailer_url": "https://www.youtube.com/watch?v=CdDxYZkCj6c"
-        },
-        {
-          "title": "Tierra de Mi Padre",
-          "subtitle": "PELÍCULA • 2026 • 1h 22m",
-          "media_type": "PELÍCULA",
-          "year": "2026",
-          "extra_info": "1h 22m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-          "overview": "En 1949, el escritor alemán Thomas Mann y su hija Erika emprenden un viaje por carretera a través de una Alemania en ruinas, desde Fráncfort —bajo dominio estadounidense— hasta Weimar —bajo control soviético—.",
-          "youtube_id": "yhTGupmbN7c",
-          "trailer_url": "https://www.youtube.com/watch?v=yhTGupmbN7c"
         }
       ]
     },
@@ -317,8 +317,8 @@
           "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
           "backdrop_url": "https://image.tmdb.org/t/p/w500/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
           "overview": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
-          "youtube_id": "4DJ6tCgoaso",
-          "trailer_url": "https://www.youtube.com/watch?v=4DJ6tCgoaso"
+          "youtube_id": "HpAhIQ613OE",
+          "trailer_url": "https://www.youtube.com/watch?v=HpAhIQ613OE"
         },
         {
           "title": "La galerista",
@@ -327,10 +327,10 @@
           "year": "2026",
           "extra_info": "1h 34m",
           "poster_url": "https://image.tmdb.org/t/p/w500/lcN6FRm3AXaUEj4FDiZ9z1HTd7p.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
           "overview": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-          "youtube_id": "pk5YdOisutI",
-          "trailer_url": "https://www.youtube.com/watch?v=pk5YdOisutI"
+          "youtube_id": "x0TsjknSwrA",
+          "trailer_url": "https://www.youtube.com/watch?v=x0TsjknSwrA"
         },
         {
           "title": "Hermanastras",
@@ -357,6 +357,18 @@
           "trailer_url": "https://www.youtube.com/watch?v=4u87tmlj4oE"
         },
         {
+          "title": "El viaje de Chihiro",
+          "subtitle": "PELÍCULA • 2001 • 2h 5m",
+          "media_type": "PELÍCULA",
+          "year": "2001",
+          "extra_info": "2h 5m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/4TfZdXABpM0j0FIyRSUQDUXxVwV.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+          "overview": "Durante la mudanza de su familia a los suburbios, una huraña niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+          "youtube_id": "5Fgq4Osh6XQ",
+          "trailer_url": "https://www.youtube.com/watch?v=5Fgq4Osh6XQ"
+        },
+        {
           "title": "Atrapada en las vacaciones",
           "subtitle": "PELÍCULA • 2026 • 1h 47m",
           "media_type": "PELÍCULA",
@@ -369,16 +381,16 @@
           "trailer_url": "https://www.youtube.com/watch?v=c9Y5ImRN-ys"
         },
         {
-          "title": "El viaje de Chihiro",
-          "subtitle": "PELÍCULA • 2001 • 2h 5m",
+          "title": "Spider-Man: A través del Spider-Verso",
+          "subtitle": "PELÍCULA • 2023 • 2h 20m",
           "media_type": "PELÍCULA",
-          "year": "2001",
-          "extra_info": "2h 5m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/4TfZdXABpM0j0FIyRSUQDUXxVwV.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
-          "overview": "Durante la mudanza de su familia a los suburbios, una huraña niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
-          "youtube_id": "5Fgq4Osh6XQ",
-          "trailer_url": "https://www.youtube.com/watch?v=5Fgq4Osh6XQ"
+          "year": "2023",
+          "extra_info": "2h 20m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/rXhgHQmtjTIQOEDU8E2TbUFMjWM.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+          "overview": "Después de reunirse con Gwen Stacy, Miles Morales, el amigable Spider-Man del vecindario de tiempo completo de Brooklyn, es catapultado a través del Multiverso, donde se encuentra con un equipo de Spider-People encargado de proteger su existencia. Pero cuando los héroes chocan sobre cómo manejar una nueva amenaza, Miles se enfrenta a las otras arañas y debe redefinir lo que significa ser un héroe para poder salvar a las personas que más ama.",
+          "youtube_id": "E4noegsHPvM",
+          "trailer_url": "https://www.youtube.com/watch?v=E4noegsHPvM"
         },
         {
           "title": "El club de la pelea",
@@ -403,18 +415,6 @@
           "overview": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
           "youtube_id": "iz9IdB0628s",
           "trailer_url": "https://www.youtube.com/watch?v=iz9IdB0628s"
-        },
-        {
-          "title": "Spider-Man: A través del Spider-Verso",
-          "subtitle": "PELÍCULA • 2023 • 2h 20m",
-          "media_type": "PELÍCULA",
-          "year": "2023",
-          "extra_info": "2h 20m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/rXhgHQmtjTIQOEDU8E2TbUFMjWM.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
-          "overview": "Después de reunirse con Gwen Stacy, Miles Morales, el amigable Spider-Man del vecindario de tiempo completo de Brooklyn, es catapultado a través del Multiverso, donde se encuentra con un equipo de Spider-People encargado de proteger su existencia. Pero cuando los héroes chocan sobre cómo manejar una nueva amenaza, Miles se enfrenta a las otras arañas y debe redefinir lo que significa ser un héroe para poder salvar a las personas que más ama.",
-          "youtube_id": "E4noegsHPvM",
-          "trailer_url": "https://www.youtube.com/watch?v=E4noegsHPvM"
         },
         {
           "title": "Parásitos",
@@ -482,18 +482,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=4WMuAEQ-LIA"
         },
         {
-          "title": "El señor de los anillos: El retorno del rey",
-          "subtitle": "PELÍCULA • 2003 • 3h 22m",
-          "media_type": "PELÍCULA",
-          "year": "2003",
-          "extra_info": "3h 22m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/gxdyleMfqmwyLVB2dy7JVl93DC9.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
-          "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
-          "youtube_id": "h-9RYiqyqjk",
-          "trailer_url": "https://www.youtube.com/watch?v=h-9RYiqyqjk"
-        },
-        {
           "title": "El señor de los anillos: La comunidad del anillo",
           "subtitle": "PELÍCULA • 2001 • 2h 59m",
           "media_type": "PELÍCULA",
@@ -504,6 +492,18 @@
           "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
           "youtube_id": "3GJp6p_mgPo",
           "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
+        },
+        {
+          "title": "El señor de los anillos: El retorno del rey",
+          "subtitle": "PELÍCULA • 2003 • 3h 22m",
+          "media_type": "PELÍCULA",
+          "year": "2003",
+          "extra_info": "3h 22m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gxdyleMfqmwyLVB2dy7JVl93DC9.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+          "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+          "youtube_id": "h-9RYiqyqjk",
+          "trailer_url": "https://www.youtube.com/watch?v=h-9RYiqyqjk"
         },
         {
           "title": "Spider-Man: Sin camino a casa",
@@ -530,6 +530,18 @@
           "trailer_url": "https://www.youtube.com/watch?v=4_KaABhCPPk"
         },
         {
+          "title": "Mi pobre angelito 2: Perdido en Nueva York",
+          "subtitle": "PELÍCULA • 1992 • 2h 1m",
+          "media_type": "PELÍCULA",
+          "year": "1992",
+          "extra_info": "2h 1m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+          "overview": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+          "youtube_id": "VfBCYaGu7Ts",
+          "trailer_url": "https://www.youtube.com/watch?v=VfBCYaGu7Ts"
+        },
+        {
           "title": "El club de la pelea",
           "subtitle": "PELÍCULA • 1999 • 2h 19m",
           "media_type": "PELÍCULA",
@@ -540,18 +552,6 @@
           "overview": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
           "youtube_id": "R7aiJtcJ0AQ",
           "trailer_url": "https://www.youtube.com/watch?v=R7aiJtcJ0AQ"
-        },
-        {
-          "title": "Iron man - El hombre de hierro",
-          "subtitle": "PELÍCULA • 2008 • 2h 6m",
-          "media_type": "PELÍCULA",
-          "year": "2008",
-          "extra_info": "2h 6m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-          "overview": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo",
-          "youtube_id": "WUvq_9XW2Do",
-          "trailer_url": "https://www.youtube.com/watch?v=WUvq_9XW2Do"
         }
       ]
     },
@@ -589,7 +589,7 @@
           "year": "2026",
           "extra_info": "2h 36m",
           "poster_url": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
           "overview": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
           "youtube_id": "S7w4cDtHyFQ",
           "trailer_url": "https://www.youtube.com/watch?v=S7w4cDtHyFQ"
@@ -631,18 +631,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=ZgrCZVjPg9g"
         },
         {
-          "title": "El señor de los anillos: El retorno del rey",
-          "subtitle": "PELÍCULA • 2003 • 3h 22m",
-          "media_type": "PELÍCULA",
-          "year": "2003",
-          "extra_info": "3h 22m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/gxdyleMfqmwyLVB2dy7JVl93DC9.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
-          "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
-          "youtube_id": "h-9RYiqyqjk",
-          "trailer_url": "https://www.youtube.com/watch?v=h-9RYiqyqjk"
-        },
-        {
           "title": "El señor de los anillos: La comunidad del anillo",
           "subtitle": "PELÍCULA • 2001 • 2h 59m",
           "media_type": "PELÍCULA",
@@ -653,6 +641,18 @@
           "overview": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
           "youtube_id": "3GJp6p_mgPo",
           "trailer_url": "https://www.youtube.com/watch?v=3GJp6p_mgPo"
+        },
+        {
+          "title": "El señor de los anillos: El retorno del rey",
+          "subtitle": "PELÍCULA • 2003 • 3h 22m",
+          "media_type": "PELÍCULA",
+          "year": "2003",
+          "extra_info": "3h 22m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/gxdyleMfqmwyLVB2dy7JVl93DC9.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+          "overview": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+          "youtube_id": "h-9RYiqyqjk",
+          "trailer_url": "https://www.youtube.com/watch?v=h-9RYiqyqjk"
         },
         {
           "title": "El club de la pelea",
@@ -708,18 +708,6 @@
           "trailer_url": "https://www.youtube.com/watch?v=UyqFAle_4aE"
         },
         {
-          "title": "F1 la película",
-          "subtitle": "PELÍCULA • 2025 • 2h 36m",
-          "media_type": "PELÍCULA",
-          "year": "2025",
-          "extra_info": "2h 36m",
-          "poster_url": "https://image.tmdb.org/t/p/w500/yKIG63pXN89EfbTA7yKpwxAU1rf.jpg",
-          "backdrop_url": "https://image.tmdb.org/t/p/w500/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-          "overview": "El piloto legendario Sonny Hayes es convencido de salir de su retiro para liderar a un equipo de la Fórmula 1 en dificultades y ser mentor de un joven piloto talentoso, mientras se busca una última oportunidad de gloria.",
-          "youtube_id": "NzbdHV0fPNg",
-          "trailer_url": "https://www.youtube.com/watch?v=NzbdHV0fPNg"
-        },
-        {
           "title": "Spider-Man: Lejos de casa",
           "subtitle": "PELÍCULA • 2019 • 2h 9m",
           "media_type": "PELÍCULA",
@@ -730,6 +718,18 @@
           "overview": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que están causando el caos en el continente. En ese momento, Parker vuelve a ponerse el traje de Spider-Man para cumplir con su labor.",
           "youtube_id": "8MI5d5WXRvM",
           "trailer_url": "https://www.youtube.com/watch?v=8MI5d5WXRvM"
+        },
+        {
+          "title": "F1 la película",
+          "subtitle": "PELÍCULA • 2025 • 2h 36m",
+          "media_type": "PELÍCULA",
+          "year": "2025",
+          "extra_info": "2h 36m",
+          "poster_url": "https://image.tmdb.org/t/p/w500/yKIG63pXN89EfbTA7yKpwxAU1rf.jpg",
+          "backdrop_url": "https://image.tmdb.org/t/p/w500/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+          "overview": "El piloto legendario Sonny Hayes es convencido de salir de su retiro para liderar a un equipo de la Fórmula 1 en dificultades y ser mentor de un joven piloto talentoso, mientras se busca una última oportunidad de gloria.",
+          "youtube_id": "NzbdHV0fPNg",
+          "trailer_url": "https://www.youtube.com/watch?v=NzbdHV0fPNg"
         },
         {
           "title": "Los asesinos de la luna",
@@ -808,6 +808,42 @@
   ],
   "flat_list": [
     {
+      "title": "Todo el amor que guardamos",
+      "subtitle": "SERIE • 2026 • 1 Temporada",
+      "media_type": "SERIE",
+      "year": "2026",
+      "extra_info": "1 Temporada",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mRkL52wHjJ7T1QU2ZHGaDAyE99F.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/rJZLO9bj2HynsnvuU5RUBLGzkJh.jpg",
+      "overview": "Sikandar, un estudiante de Derecho de Harvard, vive un suceso que le cambia la vida y le lleva a mantener a los demás a distancia. Liza es una artista con mucho talento que rebosa vitalidad, pero que tiene un pasado turbulento. Ambos se conocen en Italia.",
+      "youtube_id": "XCSFcFlkL5s",
+      "trailer_url": "https://www.youtube.com/watch?v=XCSFcFlkL5s"
+    },
+    {
+      "title": "Cómo robar un banco",
+      "subtitle": "PELÍCULA • 2026 • 2h 2m",
+      "media_type": "PELÍCULA",
+      "year": "2026",
+      "extra_info": "2h 2m",
+      "poster_url": "https://image.tmdb.org/t/p/w500/iHqjtNxzLmfWei4poUdckHmsBBz.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "overview": "Una banda de ladrones expertos en redes sociales transmite en vivo sus audaces robos bancarios, sin darse cuenta de que la fama viral que están ganando los ha puesto en la mira de un veterano agente del FBI y una brillante ingeniera de software. A pesar de que este dúo fuera de lo común los sigue cada vez más de cerca, la organización criminal lleva sus límites al extremo, arriesgándolo todo por sus ideales y por el golpe más ambicioso de sus vidas hasta ahora.",
+      "youtube_id": "-TpX_TMQTWw",
+      "trailer_url": "https://www.youtube.com/watch?v=-TpX_TMQTWw"
+    },
+    {
+      "title": "NCIS: New York",
+      "subtitle": "SERIE • 2026 • 1 Temporada",
+      "media_type": "SERIE",
+      "year": "2026",
+      "extra_info": "1 Temporada",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+      "overview": "El legendario agente del NCIS Sam Hanna regresa a la oficina local de su ciudad natal en Nueva York y se une a un agente rebelde para dirigir un nuevo equipo en misiones de alto riesgo destinadas a defender una de las ciudades y puertos más importantes del mundo.",
+      "youtube_id": "ZwMs49p4fo4",
+      "trailer_url": "https://www.youtube.com/watch?v=ZwMs49p4fo4"
+    },
+    {
       "title": "World War II: Behind Enemy Lines",
       "subtitle": "SERIE • 2026 • 1 Temporada",
       "media_type": "SERIE",
@@ -864,8 +900,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/yTn41duVqEmiBimV3itSyOpUPnU.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
       "overview": "1982. Cuando secuestran a la matriarca de una cadena de hoteles neerlandesa, su familia hace un intento desesperado por liberarla. Inspirada en una historia real.",
-      "youtube_id": "XWwGKye9aMw",
-      "trailer_url": "https://www.youtube.com/watch?v=XWwGKye9aMw"
+      "youtube_id": "JrATMknOhmA",
+      "trailer_url": "https://www.youtube.com/watch?v=JrATMknOhmA"
     },
     {
       "title": "La ley de Alicia",
@@ -924,8 +960,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/pdMyjet825NClkQFC5b6GSp3og5.jpg",
       "overview": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
-      "youtube_id": "z6MnZ3Em2go",
-      "trailer_url": "https://www.youtube.com/watch?v=z6MnZ3Em2go"
+      "youtube_id": "HuG9NsRueik",
+      "trailer_url": "https://www.youtube.com/watch?v=HuG9NsRueik"
     },
     {
       "title": "Flash Gordon",
@@ -948,8 +984,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
       "overview": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
-      "youtube_id": "qfyjbS1oC6k",
-      "trailer_url": "https://www.youtube.com/watch?v=qfyjbS1oC6k"
+      "youtube_id": "GceqsRFDsbQ",
+      "trailer_url": "https://www.youtube.com/watch?v=GceqsRFDsbQ"
     },
     {
       "title": "Atrapada en las vacaciones",
@@ -977,13 +1013,13 @@
     },
     {
       "title": "Orgullo y prejuicio",
-      "subtitle": "SERIE • 2026 • 1 Temporada",
+      "subtitle": "SERIE • 1995 • 1 Temporada",
       "media_type": "SERIE",
-      "year": "2026",
+      "year": "1995",
       "extra_info": "1 Temporada",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "overview": "Las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy en esta fiel pero innovadora adaptación de la clásica novela.",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fKUTpRxv1mnedNtHTufzWR37WkA.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/6d1yCaiI7AexmtGX2vORqEbZ0oV.jpg",
+      "overview": "Miniserie de TV de 6 episodios. Adaptación en formato miniserie de la famosa novela de Jane Austen ambientada a comienzos del siglo XIX, en la que los prejuicios y las diferencias sociales constituyen un obstáculo casi insalvable en las relaciones amorosas.",
       "youtube_id": "JrZuEkH4dhE",
       "trailer_url": "https://www.youtube.com/watch?v=JrZuEkH4dhE"
     },
@@ -1018,10 +1054,10 @@
       "year": "2026",
       "extra_info": "1h 34m",
       "poster_url": "https://image.tmdb.org/t/p/w500/lcN6FRm3AXaUEj4FDiZ9z1HTd7p.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w500/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "overview": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-      "youtube_id": "pbCv4Dhto54",
-      "trailer_url": "https://www.youtube.com/watch?v=pbCv4Dhto54"
+      "youtube_id": "x0TsjknSwrA",
+      "trailer_url": "https://www.youtube.com/watch?v=x0TsjknSwrA"
     },
     {
       "title": "Papás por conveniencia",
@@ -1056,8 +1092,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w500/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "overview": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
-      "youtube_id": "4DJ6tCgoaso",
-      "trailer_url": "https://www.youtube.com/watch?v=4DJ6tCgoaso"
+      "youtube_id": "HpAhIQ613OE",
+      "trailer_url": "https://www.youtube.com/watch?v=HpAhIQ613OE"
     },
     {
       "title": "El crimen de Pazos",
@@ -1070,42 +1106,6 @@
       "overview": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Aniceto es el autor del crimen, se enfrenta a un sistema que le parece que no está dispuesto a escuchar sus advertencias ni a proteger a la víctima. Con Aniceto en libertad y la vida de Irene pendiendo de un hilo, ¿saldrá la verdad a la luz antes de que sea demasiado tarde?",
       "youtube_id": "P4aTWHEquos",
       "trailer_url": "https://www.youtube.com/watch?v=P4aTWHEquos"
-    },
-    {
-      "title": "Bad Monkey: Negocios turbios",
-      "subtitle": "SERIE • 2024 • 2 Temporadas",
-      "media_type": "SERIE",
-      "year": "2024",
-      "extra_info": "2 Temporadas",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3PCwSxqRSo9WMYrcWdIK09bqynq.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-      "overview": "Un inspector de policía que ahora trabaja como inspector de restaurantes en el sur de Florida cae en un mundo de codicia y corrupción cuando un turista encuentra un brazo cercenado mientras pescaba. Y, sí, hay un mono.",
-      "youtube_id": "fX1S2_kmDmI",
-      "trailer_url": "https://www.youtube.com/watch?v=fX1S2_kmDmI"
-    },
-    {
-      "title": "Un deseo de Navidad en Walt Disney World",
-      "subtitle": "PELÍCULA • 2026 • 1h 25m",
-      "media_type": "PELÍCULA",
-      "year": "2026",
-      "extra_info": "1h 25m",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yLo1vqYnjHA7b41mbQs1JQNd1Hs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "overview": "Luego de una cita a ciegas fallida, Lindsey y Philip se encuentran en Walt Disney World Resort, en donde un deseo de Navidad los lleva de “no quiero volver a verte” a “felices para siempre”.",
-      "youtube_id": "CdDxYZkCj6c",
-      "trailer_url": "https://www.youtube.com/watch?v=CdDxYZkCj6c"
-    },
-    {
-      "title": "Tierra de Mi Padre",
-      "subtitle": "PELÍCULA • 2026 • 1h 22m",
-      "media_type": "PELÍCULA",
-      "year": "2026",
-      "extra_info": "1h 22m",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w500/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "overview": "En 1949, el escritor alemán Thomas Mann y su hija Erika emprenden un viaje por carretera a través de una Alemania en ruinas, desde Fráncfort —bajo dominio estadounidense— hasta Weimar —bajo control soviético—.",
-      "youtube_id": "yhTGupmbN7c",
-      "trailer_url": "https://www.youtube.com/watch?v=yhTGupmbN7c"
     }
   ]
 }
